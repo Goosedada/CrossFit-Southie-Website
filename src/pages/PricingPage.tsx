@@ -155,6 +155,37 @@ export const PricingPage = () => {
     }
   ]
 
+  const signUp = 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm'
+  const nutritionPlans = [
+    {
+      name: 'NUTRITION CONSULT',
+      price: '$99',
+      period: '/session',
+      features: [
+        '45 to 60 minutes by video, phone or in person',
+        'Send a 3-day food log first',
+        'Written starting plan with 3 to 5 changes',
+        'Follow-up email within a week'
+      ],
+      cta: 'GET STARTED',
+      href: signUp
+    },
+    {
+      name: '1:1 NUTRITION COACHING',
+      price: '$225',
+      period: '/month',
+      features: [
+        '3-month minimum',
+        'Intake consult and custom plan',
+        '15 to 20 minute weekly check-in',
+        'Text and email support',
+        'Grocery, meal, restaurant and travel help'
+      ],
+      cta: 'EMAIL US',
+      href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching'
+    }
+  ]
+
   return (
     <div className="font-sans pt-20">
       <section className="py-20 px-4" style={{ backgroundColor: '#0c1322' }}>
@@ -326,6 +357,39 @@ export const PricingPage = () => {
                   style={{ backgroundColor: '#dc2626' }}
                 >
                   GET STARTED
+                </a>
+              </div>
+            ))}
+          </div>
+
+          <h3 className="text-2xl font-bold mt-12 mb-3 text-center tracking-tight text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+            NUTRITION COACHING
+          </h3>
+          <p className="text-center mb-6 max-w-3xl mx-auto font-medium" style={{ color: 'rgba(220, 226, 247, 0.85)' }}>
+            With Coach Bobby Kasmire, B.S. in Nutrition Sciences. <Link to="/programs/nutrition-coaching" className="underline">Learn more</Link>
+          </p>
+          <div className="grid md:grid-cols-2 lg:w-2/3 lg:mx-auto gap-6">
+            {nutritionPlans.map((plan) => (
+              <div key={plan.name} className="p-6 rounded-lg transition-all text-center" style={{ backgroundColor: '#191f2f' }}>
+                <h4 className="text-xl font-bold mb-2 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>{plan.name}</h4>
+                <div className="mb-4">
+                  <span className="text-3xl font-bold" style={{ color: '#dc2626' }}>{plan.price}</span>
+                  <span style={{ color: 'rgba(220, 226, 247, 0.6)' }}>{plan.period}</span>
+                </div>
+                <ul className="space-y-2 text-left inline-block">
+                  {plan.features.map((feature, index) => (
+                    <li key={index} className="text-sm flex items-start" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>
+                      <ChevronRight className="w-4 h-4 mr-2 mt-0.5 flex-shrink-0" style={{ color: '#dc2626' }} />
+                      {feature}
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href={plan.href}
+                  className="block mt-6 text-center px-6 py-3 font-bold tracking-wide transition-colors text-white"
+                  style={{ backgroundColor: '#dc2626' }}
+                >
+                  {plan.cta}
                 </a>
               </div>
             ))}

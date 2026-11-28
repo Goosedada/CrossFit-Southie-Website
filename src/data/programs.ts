@@ -108,15 +108,25 @@ export const programs: Program[] = [
   {
     name: 'Nutrition Coaching',
     slug: 'nutrition-coaching',
-    shortDescription: '1-on-1 nutrition coaching with Coach Bobby Kasmire.',
-    fullDescription: 'One-on-one nutrition coaching with Coach Bobby Kasmire, who holds a Bachelor of Science in Nutrition Sciences.\n\nGetting Started\nEmail info@crossfitsouthie.com to set up nutrition coaching.',
+    shortDescription: '1-on-1 nutrition coaching with Coach Bobby Kasmire. $99 consult or $225/month coaching.',
+    fullDescription: 'One-on-one nutrition coaching with Coach Bobby Kasmire, who holds a Bachelor of Science in Nutrition Sciences. Start with a one-time consult, or sign up for monthly 1:1 coaching.',
     image: '/imgs/bobby.png',
     imagePosition: '50% 15%',
     actions: [
+      { label: 'BOOK A CONSULT', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' },
       { label: 'EMAIL US', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' },
       { label: 'MEET BOBBY', href: '/coaches/bobby-kasmire' }
     ],
-    seoDescription: 'One-on-one nutrition coaching with Coach Bobby Kasmire, B.S. in Nutrition Sciences, at CrossFit Southie in South Boston, MA.'
+    seoDescription: 'Nutrition coaching in South Boston with Coach Bobby Kasmire, B.S. in Nutrition Sciences. $99 consult or $225 per month 1:1 coaching.',
+    sections: [
+      { heading: 'One-time consult: $99', text: 'A 45 to 60 minute session by video, phone or in person. You send a 3-day food log first, then get a written starting plan with 3 to 5 specific changes to start with, plus a follow-up email within a week.', link: { label: 'Book a consult', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' } },
+      { heading: '1:1 coaching: $225 per month', text: 'A 3-month minimum that includes an intake consult, a custom plan, a 15 to 20 minute check-in every week, and text and email support answered within one business day on weekdays. You also get help with grocery lists, meal ideas, and restaurant and travel strategies, and you finish with a month 3 plan you can follow on your own.', link: { label: 'Email us to start coaching', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' } },
+      { heading: 'What to know first', text: 'This is general nutrition coaching. If you have a medical condition managed by diet, are pregnant, or have signs of disordered eating, we will refer you to your doctor or a registered dietitian.' },
+    ],
+    faqs: [
+      { q: 'How much is nutrition coaching?', a: 'A one-time consult is $99. 1:1 coaching is $225 per month with a 3-month minimum.' },
+      { q: 'Can I do it remotely?', a: 'The one-time consult can be done by video, phone or in person.' },
+    ]
   },
   {
     name: 'Physical Therapy',
