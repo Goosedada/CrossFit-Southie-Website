@@ -71,7 +71,7 @@ export const PricingPage = () => {
     },
     {
       name: '10 CLASS PACK',
-      price: '$250',
+      price: '$249',
       period: '/pack',
       features: [
         '10 classes',
@@ -148,6 +148,7 @@ export const PricingPage = () => {
       price: '$75',
       period: '/week',
       features: [
+        'For out-of-town CrossFitters visiting for the week',
         '7 days of drop-in access',
         'All class types included'
       ]
