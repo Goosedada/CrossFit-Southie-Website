@@ -69,6 +69,10 @@ export const archivePosts: ArchivePost[] = [
         ],
       },
       {
+        heading: 'Activation chart',
+        image: { src: '/imgs/archive/crossover-symmetry-activation-chart.jpg', alt: 'Crossover Symmetry activation chart: row, reverse fly, pulldown, 90/90, scaption, incline plus and victory', width: 447, height: 447 },
+      },
+      {
         heading: 'Which program to use',
         list: [
           'Activation: before shoulder-heavy barbell or gymnastics work. Move at a controlled pace with a pause at the end of each rep.',
