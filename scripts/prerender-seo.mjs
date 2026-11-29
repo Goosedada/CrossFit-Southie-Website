@@ -59,23 +59,24 @@ function replaceOrFail(html, regex, replacement, label) {
   return html.replace(regex, replacement)
 }
 
+// Replacements are functions so a "$" in the text (e.g. a price like "$119") is kept as written.
 function renderPage(meta, { home = false } = {}) {
   const url = absoluteUrl(meta.path)
   let html = template
   html = replaceOrFail(html, /<title>[\s\S]*?<\/title>/, `<title>${escText(meta.title)}</title>`, '<title>')
-  html = replaceOrFail(html, /(<meta name="description" content=")[^"]*(")/, `$1${esc(meta.description)}$2`, 'meta description')
-  html = replaceOrFail(html, /(<meta property="og:title" content=")[^"]*(")/, `$1${esc(meta.title)}$2`, 'og:title')
-  html = replaceOrFail(html, /(<meta property="og:description" content=")[^"]*(")/, `$1${esc(meta.description)}$2`, 'og:description')
-  html = replaceOrFail(html, /(<meta property="og:url" content=")[^"]*(")/, `$1${url}$2`, 'og:url')
-  html = replaceOrFail(html, /(<meta name="twitter:title" content=")[^"]*(")/, `$1${esc(meta.title)}$2`, 'twitter:title')
-  html = replaceOrFail(html, /(<meta name="twitter:description" content=")[^"]*(")/, `$1${esc(meta.description)}$2`, 'twitter:description')
-  html = replaceOrFail(html, /(<meta name="twitter:url" content=")[^"]*(")/, `$1${url}$2`, 'twitter:url')
+  html = replaceOrFail(html, /(<meta name="description" content=")[^"]*(")/, (_, a, b) => a + esc(meta.description) + b, 'meta description')
+  html = replaceOrFail(html, /(<meta property="og:title" content=")[^"]*(")/, (_, a, b) => a + esc(meta.title) + b, 'og:title')
+  html = replaceOrFail(html, /(<meta property="og:description" content=")[^"]*(")/, (_, a, b) => a + esc(meta.description) + b, 'og:description')
+  html = replaceOrFail(html, /(<meta property="og:url" content=")[^"]*(")/, (_, a, b) => a + url + b, 'og:url')
+  html = replaceOrFail(html, /(<meta name="twitter:title" content=")[^"]*(")/, (_, a, b) => a + esc(meta.title) + b, 'twitter:title')
+  html = replaceOrFail(html, /(<meta name="twitter:description" content=")[^"]*(")/, (_, a, b) => a + esc(meta.description) + b, 'twitter:description')
+  html = replaceOrFail(html, /(<meta name="twitter:url" content=")[^"]*(")/, (_, a, b) => a + url + b, 'twitter:url')
 
   if (meta.noindex) {
-    html = replaceOrFail(html, /(<meta name="robots" content=")[^"]*(")/, '$1noindex, follow$2', 'meta robots')
+    html = replaceOrFail(html, /(<meta name="robots" content=")[^"]*(")/, (_, a, b) => a + 'noindex, follow' + b, 'meta robots')
     html = html.replace(/\s*<link rel="canonical"[^>]*>/, '') // no canonical on noindex pages
   } else {
-    html = replaceOrFail(html, /(<link rel="canonical" href=")[^"]*(")/, `$1${url}$2`, 'canonical')
+    html = replaceOrFail(html, /(<link rel="canonical" href=")[^"]*(")/, (_, a, b) => a + url + b, 'canonical')
   }
 
   // Structured data that only describes the home page (e.g. the intro video) is dropped elsewhere.
