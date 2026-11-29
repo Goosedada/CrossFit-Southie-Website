@@ -35,7 +35,8 @@ export const programs: Program[] = [
     parent: 'strive',
     shortDescription: 'The world series of fitness racing. High-volume cardio and functional strength endurance.',
     fullDescription: 'HYROX is the World Series of Fitness Racing. Train for competition with running and functional exercises combined. Ideal for athletes preparing for HYROX events. This program combines endurance running with functional fitness exercises in a race format. Whether you are looking to compete in HYROX events or simply improve your overall conditioning, this program will push you to new limits.',
-    image: '/imgs/hyrox.jpg'
+    image: '/imgs/hyrox-sled.jpg',
+    imagePosition: '50% 15%'
   },
   {
     name: 'STRIVE HIIT',
@@ -55,7 +56,8 @@ export const programs: Program[] = [
       { q: 'What happens at my first class?', a: 'Your first class is a complimentary intro session. Arrive 5 to 10 minutes early, wear workout gear and bring a water bottle.' },
       { q: 'Are there barbells in STRIVE HIIT?', a: 'No. STRIVE classes have no barbells or high-skill gymnastics.' },
     ],
-    image: '/imgs/hiit.jpg'
+    image: '/imgs/strive-hiit-bikes.jpg',
+    imagePosition: '50% 40%'
   },
   {
     name: 'STRIVE Strength & Conditioning',
@@ -75,7 +77,8 @@ export const programs: Program[] = [
       { q: 'What happens at my first class?', a: 'Your first class is a complimentary intro session. Arrive 5 to 10 minutes early, wear workout gear and bring a water bottle.' },
       { q: 'Does the class use barbells?', a: 'No. STRIVE classes have no barbells or high-skill gymnastics.' },
     ],
-    image: '/imgs/ssc.jpg'
+    image: '/imgs/ssc-kettlebells.jpg',
+    imagePosition: '50% 35%'
   },
   {
     name: 'Fundamentals',
@@ -147,7 +150,8 @@ export const programs: Program[] = [
     slug: 'strive',
     shortDescription: 'HIIT, Strength & Conditioning and HYROX classes in one program.',
     fullDescription: 'STRIVE is our program for people who want coached group training that builds conditioning, strength and endurance. One program gives you access to three types of classes: HIIT, Strength & Conditioning and HYROX.\n\nThree Ways To Train\nSTRIVE HIIT is our signature conditioning class: low skill, maximum effort. STRIVE Strength & Conditioning builds lean muscle and athletic performance through progressive strength training. STRIVE HYROX combines running with functional exercises to prepare you for fitness racing or simply improve your overall conditioning.\n\nMembership\nSTRIVE memberships include HIIT, Strength & Conditioning and HYROX classes, with 2x per week, 3x per week and unlimited options. They are monthly and can be cancelled at any time. CrossFit memberships also include access to these classes.',
-    image: '/imgs/hiit.jpg'
+    image: '/imgs/strive-hiit-bikes.jpg',
+    imagePosition: '50% 40%'
   }
 ]
 

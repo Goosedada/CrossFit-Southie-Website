@@ -28,8 +28,8 @@ export const About = () => (
       <div className="relative">
         <div className="aspect-square overflow-hidden rounded-xl" style={{ backgroundColor: '#232a3a' }}>
           <img loading="lazy" decoding="async"
-            src="/imgs/community2.jpg"
-            alt="Interior of CrossFit Southie gym floor"
+            src="/imgs/gym-rower.jpg"
+            alt="Member rowing on the CrossFit Southie gym floor"
             className="w-full h-full object-cover"
           />
         </div>

@@ -84,7 +84,7 @@ export const coaches = [
     name: 'Tom Kuchenruether',
     slug: 'tom-kuchenruether',
     role: 'Coach',
-    image: '/imgs/tom.png',
+    image: '/imgs/tom-run.jpg',
     bio: 'Tom Kuchenruether is a long-time coach at CrossFit Southie. He started CrossFit in May 2011 and started coaching at Southie in 2016.\n\nHe brings commitment both in and outside of the gym, frequently attending social events and helping outside of class when needed. He grew up in New Jersey and works in Technology.',
     certifications: ['CrossFit Level 2', 'CrossFit Level 1', 'CrossFit Specialty Course: Aerobic Capacity', 'BS Management Information Systems'],
     achievements: ['13+ years of CrossFit experience', '8+ years coaching', 'Active participant in Southie Showdown']

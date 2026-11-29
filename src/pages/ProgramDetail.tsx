@@ -157,6 +157,7 @@ export const ProgramDetail = () => {
                   <img loading="lazy" decoding="async"
                     src={child.image}
                     alt={child.name}
+                    style={{ objectPosition: child.imagePosition }}
                     className="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0c1322] via-[#0c1322]/60 to-transparent" />
