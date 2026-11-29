@@ -40,7 +40,7 @@ export const Programs = () => (
       <div className="flex flex-col md:flex-row md:justify-between md:items-end gap-6 mb-10 md:mb-16">
         <div>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-black uppercase tracking-tighter leading-none text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>PROGRAMS</h2>
-          <p className="mt-4 max-w-md text-base md:text-lg" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>Multi-disciplinary training for every level of human performance.</p>
+          <p className="mt-4 max-w-md text-base md:text-lg" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>Coached classes for every level. Find the one that fits you.</p>
         </div>
         <div>
           <a

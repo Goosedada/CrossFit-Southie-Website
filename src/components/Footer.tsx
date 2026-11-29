@@ -48,7 +48,7 @@ export const Footer = () => (
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
         <div className="flex flex-col items-center sm:items-start gap-2">
           <img src="/imgs/logo.png" alt="CrossFit Southie" className="h-6 w-auto" style={{ opacity: 0.85 }} />
-          <span className="text-xs tracking-wider" style={{ color: 'rgba(220, 226, 247, 0.5)' }}>Redefining human performance through gritty, practical, and community-driven strength training in South Boston.</span>
+          <span className="text-xs tracking-wider" style={{ color: 'rgba(220, 226, 247, 0.5)' }}>South Boston's home for CrossFit, HYROX and strength training. Real coaching, real community.</span>
           <span className="text-xs tracking-wider" style={{ color: 'rgba(220, 226, 247, 0.5)' }}>© {new Date().getFullYear()} - All rights reserved. Part of STRIVE Fitness & Performance.</span>
         </div>
         <a
