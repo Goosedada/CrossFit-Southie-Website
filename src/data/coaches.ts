@@ -76,6 +76,10 @@ export const coaches = [
     slug: 'stephen-murphy',
     role: 'Coach',
     image: '/imgs/stephen-murphy.jpg',
+    photos: [
+      { src: '/imgs/coaches/steve-handstand.jpg', alt: 'Coach Steve Murphy walking on his hands' },
+      { src: '/imgs/coaches/steve-side-plank.jpg', alt: 'Coach Steve Murphy holding a side plank on a box' },
+    ],
     bio: "Steve Murphy (nickname: \"Murph\") is a CrossFit OG who has been doing CrossFit since 2011 and coaching since 2018. He joined the CFS team in 2022, and his extensive experience shows both in the classes he coaches and the ones he participates in.\n\nWhich classes do you currently coach?\n\nMondays 7AM and 8AM\n\nHow long have you been involved in CrossFit?\n\nI've been doing CrossFit since 2011 and coaching since 2018.\n\nWhat is your favorite part of being a CrossFit Coach?\n\nWatching someone accomplish something they've never done before, be it skill development or hitting a PR is truly amazing.\n\nWhat is your favorite WOD and Movement?\n\nEither Grace or Nate, both are super fun workouts.\n\nTell us your athletic background!\n\nI grew up playing football and baseball with some extreme sports mixed in. Then I transitioned to Ultimate Frisbee and Rugby in college.\n\nGive us a small piece of advice for newbies and/or veteran athletes\n\nContinuing to show up will yield some pretty magnificent results.\n\nAny fun facts that most people don't know about you?\n\nI'm quite the nerd and have a spreadsheet of all the concerts I've attended (over 180 to date).\n\nWhat do you enjoy about the CFS Community:\n\nThe CFS community is incredibly supportive. Whether you're chasing a PR or just trying to get through a tough workout, there's always someone cheering you on.",
     certifications: ['CrossFit Level 2'],
     achievements: ['CrossFit since 2011', 'Coaching since 2018', 'CrossFit OG', 'Mondays 7AM and 8AM']
@@ -166,6 +170,9 @@ export const coaches = [
     slug: 'carly-stote',
     role: 'Physical Therapist',
     image: '/imgs/carly.png',
+    photos: [
+      { src: '/imgs/coaches/carly-1.jpg', alt: 'Carly Stote with teammates at a competition' },
+    ],
     bio: "Our favorite PT, Carly Stote, has launched her own practice right here inside CrossFit Southie! We're incredibly proud of Carly and excited for her next chapter.\n\nHer new practice is called Strength and Sports Physical Therapy & Recovery Center, and she will continue to see patients in the PT room conveniently located in the back of the gym.\n\nWhat to expect:\n\nPersonalized, one-on-one physical therapy focused on relieving pain, restoring movement, and getting you back to the activities and sports you love. Carly creates customized, goal-oriented exercise plans tailored to your specific needs.\n\nTreatments include hands-on manual therapy techniques such as:\n\nDry needling, Graston, cupping, soft tissue massage, active release techniques, and joint mobilizations to reduce pain, boost mobility, and optimize how your body moves and performs.\n\nThe practice accepts most insurances, and also offers cash-based services plus bodywork recovery options.\n\nIf you're dealing with an injury, want to improve performance, or just need some expert recovery support, reach out to Carly!",
     certifications: ['Doctor of Physical Therapy (DPT)', 'Dry Needling', 'Graston Technique', 'Active Release Techniques (ART)', 'Joint Mobilizations'],
     achievements: [],

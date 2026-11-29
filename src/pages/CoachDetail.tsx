@@ -155,6 +155,15 @@ export const CoachDetail = () => {
           </div>
         </div>
       </section>
+      {coach.photos && coach.photos.length > 0 && (
+        <section className="pb-20 px-4" style={{ backgroundColor: '#0c1322' }}>
+          <div className={`mx-auto grid gap-4 ${coach.photos.length > 1 ? 'max-w-4xl sm:grid-cols-2' : 'max-w-xl'}`}>
+            {coach.photos.map(photo => (
+              <img key={photo.src} src={photo.src} alt={photo.alt} loading="lazy" className="w-full aspect-square object-cover rounded-lg" />
+            ))}
+          </div>
+        </section>
+      )}
       <section className="py-16 px-4" style={{ backgroundColor: '#141b2b' }}>
         <div className="max-w-4xl mx-auto">
           <div className="grid md:grid-cols-2 gap-8">
