@@ -2,12 +2,7 @@ export const Hero = () => (
   <section className="relative min-h-screen w-full flex items-center justify-start overflow-hidden pt-20">
     <div className="absolute inset-0 z-0">
       <div
-        className="w-full h-full opacity-60"
-        style={{
-          backgroundImage: `url('/imgs/hero-road-race.jpg')`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center 60%'
-        }}
+        className="w-full h-full opacity-60 bg-cover bg-center bg-[url('/imgs/hero-phone-runners.jpg')] md:bg-[url('/imgs/hero-road-race.jpg')] md:bg-[position:center_60%]"
       />
       <div className="absolute inset-0" style={{
         background: 'linear-gradient(0deg, #0c1322 0%, rgba(12, 19, 34, 0.4) 50%, rgba(12, 19, 34, 0.2) 100%)'
