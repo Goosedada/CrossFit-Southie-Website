@@ -29,7 +29,7 @@ export const truncate = (text: string, max: number) => {
 export const STATIC_PAGES: Record<string, PageMeta> = {
   '/': {
     path: '/',
-    title: 'South Boston Gym: CrossFit, STRIVE & HIIT | CrossFit Southie',
+    title: 'South Boston Gym: CrossFit, STRIVE, HIIT & HYROX | CrossFit Southie',
     description:
       'A South Boston gym for CrossFit, STRIVE HIIT, strength, HYROX and personal training. Expert coaches and 24-hour access. Try a free class!',
   },

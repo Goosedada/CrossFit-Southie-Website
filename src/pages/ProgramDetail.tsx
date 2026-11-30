@@ -48,14 +48,16 @@ export const ProgramDetail = () => {
             <ArrowLeft className="w-4 h-4 mr-2" />
             {parentProgram ? `Back to ${parentProgram.name}` : 'Back to Home'}
           </Link>
-          <div className="aspect-video overflow-hidden rounded-lg mb-8 max-w-3xl mx-auto">
-            <img
-              src={program.image}
-              alt={program.name}
-              className="w-full h-full object-cover"
-              style={{ objectPosition: program.imagePosition }}
-            />
-          </div>
+          {!program.hideHeroImage && (
+            <div className="aspect-video overflow-hidden rounded-lg mb-8 max-w-3xl mx-auto">
+              <img
+                src={program.image}
+                alt={program.name}
+                className="w-full h-full object-cover"
+                style={{ objectPosition: program.imagePosition }}
+              />
+            </div>
+          )}
           <h1 className="text-3xl md:text-4xl font-bold mb-6 tracking-tight text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
             {program.name}
           </h1>

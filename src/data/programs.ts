@@ -10,6 +10,8 @@ export type Program = {
   fullDescription: string
   image: string
   imagePosition?: string
+  // Show the photo only on the home page card, not at the top of the program page
+  hideHeroImage?: boolean
   isFlagship?: boolean
   // Replaces the free class and join buttons
   actions?: ProgramAction[]
@@ -227,6 +229,7 @@ export const programs: Program[] = [
     fullDescription: 'Eat to support your training and your life.\nOne-on-one nutrition coaching with Coach Bobby Kasmire, who holds a Bachelor of Science in Nutrition Sciences. Start with a one-time consult, or get ongoing support with monthly 1:1 coaching.',
     image: '/imgs/storefront.jpg',
     imagePosition: '50% 60%',
+    hideHeroImage: true,
     actions: [
       { label: 'BOOK A CONSULT', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' },
       { label: 'EMAIL US', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' },
