@@ -23,7 +23,7 @@ const TOPICS: Topic[] = [
   { label: "Nutrition & PT", keys: ["nutrition", "nutrition coach", "consult", "diet", "physical therap", "physio", "injur", "rehab", "pain"],
     answer: "Nutrition coaching with Coach Bobby Kasmire: a one-time consult is $99, and 1:1 coaching is $225 a month with a 3-month minimum. We also have strength and sports physical therapy with Carly Stote, DPT, inside our gym.", link: ["Nutrition", "/programs/nutrition-coaching/"], more: ["Physical therapy", "/programs/physical-therapy/"] },
   { label: "Location", keys: ["where", "location", "address", "located", "direction", "park"],
-    answer: "We're at 383 Dorchester Ave Front, Boston, MA 02127, in South Boston. We have two large shared parking lots.", link: ["Contact page", "/contact/"] },
+    answer: "We're at 383 Dorchester Ave Front, Boston, MA 02127, in South Boston. We have two large shared parking lots, and we are about a half mile from both the Broadway and Andrew Red Line stations.", link: ["Contact page", "/contact/"] },
   { label: "Coaches", keys: ["coach", "trainer", "staff"],
     answer: "Meet the people who run our classes on the coaches page.", link: ["Our coaches", "/team/"] },
 ];

@@ -49,7 +49,7 @@ export const STATIC_PAGES: Record<string, PageMeta> = {
     path: '/contact',
     title: 'Contact & Location | CrossFit Southie',
     description:
-      'Visit CrossFit Southie at 383 Dorchester Ave, South Boston, MA 02127. Class hours, parking and email.',
+      'Visit CrossFit Southie at 383 Dorchester Ave, South Boston, MA 02127, between the Broadway and Andrew Red Line stations. Hours, parking and email.',
   },
   '/10-components-physical-fitness': {
     path: '/10-components-physical-fitness',

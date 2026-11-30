@@ -82,7 +82,7 @@ export const programs: Program[] = [
         'STRIVE class packs: $99 for 5, $179 for 10, $299 for 20',
         'Single drop-in class: $30',
       ], link: { label: 'See all pricing', href: '/pricing/' } },
-      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
+      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots, about a half mile from both the Broadway and Andrew Red Line stations. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
       { q: 'Do I have to sign up for a HYROX race?', a: 'No. Plenty of members take the class just for the conditioning.' },
@@ -121,7 +121,7 @@ export const programs: Program[] = [
         'STRIVE class packs: $99 for 5, $179 for 10, $299 for 20',
         'Single drop-in class: $30',
       ], link: { label: 'See all pricing', href: '/pricing/' } },
-      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
+      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots, about a half mile from both the Broadway and Andrew Red Line stations. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
       { q: 'Do I need to be in shape to start?', a: 'No. All levels are welcome and every class scales to you.' },
@@ -157,7 +157,7 @@ export const programs: Program[] = [
         'STRIVE class packs: $99 for 5, $179 for 10, $299 for 20',
         'Single drop-in class: $30',
       ], link: { label: 'See all pricing', href: '/pricing/' } },
-      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
+      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots, about a half mile from both the Broadway and Andrew Red Line stations. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
       { q: 'Do I need strength training experience?', a: 'No. All levels are welcome and coaches scale every class to you.' },
@@ -227,7 +227,7 @@ export const programs: Program[] = [
       { heading: 'Pricing', text: 'Personal training is $99 per session.', link: { label: 'See all pricing', href: '/pricing/' } },
       { heading: 'How to get started', text: 'Sign up online, or email info@crossfitsouthie.com with your goals and the times that work for you, and we will match you with a coach.', link: { label: 'Sign up now', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' } },
       { heading: 'Related one-on-one services', text: 'We also offer nutrition coaching with Coach Bobby Kasmire, and physical therapy with Carly Stote, DPT, whose practice is inside our gym.', link: { label: 'Physical therapy', href: '/programs/physical-therapy/' } },
-      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
+      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots, about a half mile from both the Broadway and Andrew Red Line stations. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
       { q: 'How do I book a session?', a: 'Sign up online or email info@crossfitsouthie.com to get set up.' },
@@ -235,7 +235,7 @@ export const programs: Program[] = [
       { q: 'Who are the personal trainers?', a: 'Our head coaches: Chris Gosler, Bobby Kasmire, LeLe Xavier, Chris Berretta and Sebastian Buhaley.' },
       { q: 'Do I need experience to work with a personal trainer?', a: 'No. Personal training is a great fit if you are new to training and want individual attention.' },
       { q: 'Can a trainer help with one skill or lift?', a: 'Yes. Sessions can focus on a specific skill or lift, or on a goal like building muscle or preparing for a competition.' },
-      { q: 'Where is personal training held?', a: 'At our gym at 383 Dorchester Ave Front in South Boston, with two large shared parking lots.' },
+      { q: 'Where is personal training held?', a: 'At our gym at 383 Dorchester Ave Front in South Boston, with two large shared parking lots, about a half mile from both the Broadway and Andrew Red Line stations.' },
     ],
     image: '/imgs/personaltraining.jpg'
   },
@@ -268,7 +268,7 @@ export const programs: Program[] = [
         'A month 3 plan you can follow on your own',
       ], link: { label: 'Email us to start coaching', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' } },
       { heading: 'Your nutrition coach', text: 'Coach Bobby Kasmire holds a Bachelor of Science in Nutrition Sciences and also coaches CrossFit at our gym.', link: { label: 'Meet Bobby', href: '/coaches/bobby-kasmire/' } },
-      { heading: 'Nutrition coaching at a South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. You can pair nutrition coaching with our fitness classes or personal training.', link: { label: 'See fitness classes', href: '/fitness-classes/' } },
+      { heading: 'Nutrition coaching at a South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots, about a half mile from both the Broadway and Andrew Red Line stations. You can pair nutrition coaching with our fitness classes or personal training.', link: { label: 'See fitness classes', href: '/fitness-classes/' } },
       { heading: 'What to know first', text: 'This is general nutrition coaching. If you have a medical condition managed by diet, are pregnant, or have signs of disordered eating, we will refer you to your doctor or a registered dietitian.' },
     ],
     faqs: [

@@ -119,7 +119,7 @@ export const FitnessClassesPage = () => {
 
           <section>
             <h2 className="text-2xl font-bold mb-3 text-white" style={heading}>Visit our South Boston gym</h2>
-            <p className="text-lg mb-2" style={body}>383 Dorchester Ave Front, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.</p>
+            <p className="text-lg mb-2" style={body}>383 Dorchester Ave Front, with two large shared parking lots, about a half mile from both the Broadway and Andrew Red Line stations. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.</p>
             <Link to="/contact/" className="inline-block font-bold underline" style={link}>Get directions</Link>
           </section>
         </div>
