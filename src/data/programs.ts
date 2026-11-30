@@ -190,7 +190,7 @@ export const programs: Program[] = [
     ],
     faqs: [
       { q: 'Do I have to do Fundamentals before CrossFit classes?', a: 'It is optional, but it is the best way to learn the movements before joining a regular class.' },
-      { q: 'What if I miss a session?', a: 'Talk to your coach and we will help you catch up.' },
+      { q: 'What if I miss a session?', a: 'Sessions are not always made up, so try to make as many as you can. Talk to your coach about anything you missed.' },
       { q: 'Can I try a class first?', a: 'Yes. Your first class is a free intro session.' },
     ],
     image: '/imgs/crossfit-front-squats.jpg',

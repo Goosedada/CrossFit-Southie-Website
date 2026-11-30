@@ -91,7 +91,7 @@ export const STATIC_PAGES: Record<string, PageMeta> = {
     path: '/what-to-expect',
     title: 'What to Expect at Your First Class | CrossFit Southie',
     description:
-      'New to CrossFit? See what to expect at your first class at CrossFit Southie in South Boston, from the free intro session to coaching and scaling.',
+      'New to CrossFit or STRIVE? See what to expect at your free first class at CrossFit Southie in South Boston, plus one-on-one intros and Fundamentals.',
   },
 }
 

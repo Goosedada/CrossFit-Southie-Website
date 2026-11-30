@@ -23,7 +23,7 @@ export const WhatToExpectPage = () => {
             WHAT TO EXPECT
           </h1>
           <p className="text-lg" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
-            Your guide to starting your fitness journey at CrossFit Southie
+            Your guide to getting started with CrossFit or STRIVE classes at CrossFit Southie
           </p>
           <img
             src="/imgs/personal.jpg"
@@ -41,22 +41,26 @@ export const WhatToExpectPage = () => {
           <div className="flex items-start gap-6">
             <div className="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center text-2xl font-black text-white" style={{ backgroundColor: '#dc2626', fontFamily: "'Space Grotesk', sans-serif" }}>1</div>
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Your Free Intro Session</h2>
+              <h2 className="text-2xl md:text-3xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Your Free Intro Class</h2>
               <p className="text-lg mb-4" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
-                Every new member starts with a complimentary intro session. This is your chance to meet our coaches, learn the fundamental movements, and experience our community firsthand.
+                Your first class is free, whether you want to try CrossFit or STRIVE. It usually runs alongside one of our beginner-friendly classes, so you meet the coaches, learn the movements and train with the group.
               </p>
               <ul className="space-y-2" style={{ color: 'rgba(220, 226, 247, 0.7)' }}>
                 <li className="flex items-start">
                   <span className="mr-2" style={{ color: '#dc2626' }}>•</span>
-                  Learn proper technique for basic movements
+                  Pick a free trial class time that works for you and book it online
                 </li>
                 <li className="flex items-start">
                   <span className="mr-2" style={{ color: '#dc2626' }}>•</span>
-                  Get a feel for our training style and community
+                  A coach shows you proper technique and scales the workout to your level
                 </li>
                 <li className="flex items-start">
                   <span className="mr-2" style={{ color: '#dc2626' }}>•</span>
-                  No pressure, no judgment - just fitness
+                  Can't make any of the listed times? Email info@crossfitsouthie.com and we can set up a one-on-one intro session instead
+                </li>
+                <li className="flex items-start">
+                  <span className="mr-2" style={{ color: '#dc2626' }}>•</span>
+                  No pressure, no judgment, just fitness
                 </li>
               </ul>
             </div>
@@ -70,7 +74,10 @@ export const WhatToExpectPage = () => {
           <div className="flex items-start gap-6">
             <div className="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center text-2xl font-black text-white" style={{ backgroundColor: '#dc2626', fontFamily: "'Space Grotesk', sans-serif" }}>2</div>
             <div>
-              <h2 className="text-2xl md:text-3xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Fundamentals Course (optional)</h2>
+              <h2 className="text-2xl md:text-3xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Fundamentals Course (optional, for CrossFit)</h2>
+              <p className="text-lg mb-4" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
+                Fundamentals is a monthly beginner course for people starting CrossFit. It meets every Monday and Thursday at 7pm, except holidays. STRIVE classes have no barbells or high-skill gymnastics, so you can join them right after your free class.
+              </p>
               <ul className="space-y-2" style={{ color: 'rgba(220, 226, 247, 0.7)' }}>
                 <li className="flex items-start">
                   <span className="mr-2" style={{ color: '#dc2626' }}>•</span>
@@ -90,7 +97,7 @@ export const WhatToExpectPage = () => {
                 </li>
                 <li className="flex items-start">
                   <span className="mr-2" style={{ color: '#dc2626' }}>•</span>
-                  Build confidence to join any class on the schedule
+                  Build confidence to join any CrossFit class on the schedule
                 </li>
               </ul>
             </div>
@@ -186,8 +193,10 @@ export const WhatToExpectPage = () => {
             {[
               { q: "How long is the Fundamentals course?", a: "Our Fundamentals course runs monthly, with classes every Monday and Thursday at 7pm throughout the month, except holidays." },
               { q: "What if I can't do a pull-up or push-up?", a: "No problem! All movements are scalable. Our coaches will teach you modified versions that work for your current fitness level, and you'll progress from there." },
-              { q: "Is CrossFit safe for beginners?", a: "Absolutely. With proper coaching and scaling, CrossFit is one of the safest and most effective fitness programs for all fitness levels." },
-              { q: "What if I miss a Fundamentals session?", a: "Life happens! We offer makeup sessions and flexible scheduling. Just talk to your coach and we'll get you back on track." },
+              { q: "Are CrossFit and STRIVE safe for beginners?", a: "Yes. Every class is coached, and coaches scale the movements and weights to your level." },
+              { q: "What if I miss a Fundamentals session?", a: "Fundamentals sessions aren't always made up, so try to make as many as you can. If you miss one, talk to your coach about what you missed before joining regular classes." },
+              { q: "Do I need Fundamentals for STRIVE classes?", a: "No. Fundamentals is for CrossFit. STRIVE HIIT, Strength & Conditioning and HYROX classes are beginner-friendly, so you can start after your free class." },
+              { q: "What if I can't make any of the free trial class times?", a: "Email info@crossfitsouthie.com and we can set up a one-on-one intro session at a time that works for you." },
             ].map((item, idx) => (
               <div key={idx} className="p-6 rounded-lg" style={{ backgroundColor: '#191f2f' }}>
                 <h3 className="font-bold mb-2 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>{item.q}</h3>
@@ -222,7 +231,7 @@ export const WhatToExpectPage = () => {
             READY TO START?
           </h2>
           <p className="text-xl mb-8 opacity-90 text-white">
-            Book your free intro session today and experience the CrossFit Southie difference.
+            Book your free intro session today and try CrossFit or STRIVE at CrossFit Southie.
           </p>
           <a
             href="https://crossfitsouthie.sites.zenplanner.com/freeTrial.cfm"
