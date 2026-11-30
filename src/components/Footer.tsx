@@ -10,7 +10,7 @@ export const Footer = () => (
           <ul className="space-y-3">
             <li><Link to="/#programs" className="text-sm hover:text-white transition-all" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>Programs</Link></li>
             <li><Link to="/fitness-classes/" className="text-sm hover:text-white transition-all" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>Fitness Classes</Link></li>
-            <li><a href="https://crossfitsouthie.sites.zenplanner.com/calendar.cfm" className="text-sm hover:text-white transition-all" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>Schedule</a></li>
+            <li><a href="/schedule/" className="text-sm hover:text-white transition-all" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>Schedule</a></li>
             <li><a href="https://crossfitsouthie.sites.zenplanner.com/freeTrial.cfm" className="text-sm hover:text-white transition-all" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>Free Trial</a></li>
           </ul>
         </div>

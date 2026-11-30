@@ -83,7 +83,7 @@ export const Navigation = () => {
               </div>
             )}
           </div>
-          <a href="https://crossfitsouthie.sites.zenplanner.com/calendar.cfm" className="font-bold uppercase tracking-tighter text-white hover:text-red-500 transition-colors duration-300" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Schedule</a>
+          <a href="/schedule/" className="font-bold uppercase tracking-tighter text-white hover:text-red-500 transition-colors duration-300" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Schedule</a>
           <div className="relative">
             <button
               className="font-bold uppercase tracking-tighter text-white hover:text-red-500 transition-colors duration-300 flex items-center"
@@ -192,7 +192,7 @@ export const Navigation = () => {
                 ))}
               </div>
             )}
-            <a href="https://crossfitsouthie.sites.zenplanner.com/calendar.cfm" className="font-bold uppercase tracking-tighter text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Schedule</a>
+            <a href="/schedule/" className="font-bold uppercase tracking-tighter text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Schedule</a>
             <button
               className="font-bold uppercase tracking-tighter text-white text-left"
               style={{ fontFamily: "'Space Grotesk', sans-serif" }}

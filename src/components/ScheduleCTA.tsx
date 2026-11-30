@@ -23,7 +23,7 @@ export const ScheduleCTA = () => (
           Try a Free Class
         </a>
         <a
-          href="https://crossfitsouthie.sites.zenplanner.com/calendar.cfm"
+          href="/schedule/"
           className="px-12 py-6 text-2xl font-black uppercase tracking-tighter border-2 text-white hover:bg-white/10 transition-all"
           style={{ borderColor: 'white', fontFamily: "'Space Grotesk', sans-serif" }}
         >

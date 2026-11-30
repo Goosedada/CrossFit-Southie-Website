@@ -5,6 +5,7 @@ import HelpBot from '@/components/HelpBot'
 import { ScrollToHash } from '@/components/ScrollToHash'
 import { RouteMeta } from '@/components/RouteMeta'
 import { HomePage } from '@/pages/HomePage'
+import { SchedulePage } from '@/pages/SchedulePage'
 import { PricingPage } from '@/pages/PricingPage'
 import { TeamPage } from '@/pages/TeamPage'
 import { CoachDetail } from '@/pages/CoachDetail'
@@ -31,6 +32,7 @@ function App() {
         <Route path="/programs/:slug" element={<ProgramDetail />} />
         <Route path="/programs/:parent/:slug" element={<ProgramDetail />} />
         <Route path="/pricing" element={<PricingPage />} />
+        <Route path="/schedule" element={<SchedulePage />} />
         <Route path="/fitness-classes" element={<FitnessClassesPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/10-components-physical-fitness" element={<FitnessComponentsPage />} />

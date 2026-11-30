@@ -44,7 +44,7 @@ export const Programs = () => (
         </div>
         <div>
           <a
-            href="https://crossfitsouthie.sites.zenplanner.com/calendar.cfm"
+            href="/schedule/"
             className="font-bold uppercase tracking-widest flex items-center gap-2 hover:gap-4 transition-all text-sm md:text-base"
             style={{ color: '#dc2626', fontFamily: "'Space Grotesk', sans-serif" }}
           >

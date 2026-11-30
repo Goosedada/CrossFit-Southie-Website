@@ -87,6 +87,12 @@ export const STATIC_PAGES: Record<string, PageMeta> = {
     description:
       'Group fitness classes in South Boston: CrossFit, HIIT, strength and conditioning and HYROX. See class times and prices. First class free.',
   },
+  '/schedule': {
+    path: '/schedule',
+    title: 'Class Schedule | CrossFit Southie',
+    description:
+      'Weekly class schedule at CrossFit Southie in South Boston: CrossFit, STRIVE HIIT, Strength & Conditioning and HYROX, early morning to evening.',
+  },
   '/what-to-expect': {
     path: '/what-to-expect',
     title: 'What to Expect at Your First Class | CrossFit Southie',
