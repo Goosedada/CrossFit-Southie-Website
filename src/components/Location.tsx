@@ -35,7 +35,7 @@ export const Location = () => (
         </div>
         <div className="bg-gray-200 aspect-video flex items-center justify-center overflow-hidden" style={{ backgroundColor: '#232a3a' }}>
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10909.146600308768!2d-71.0684605805648!3d42.33547551950219!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e37a670d8f7ec5%3A0xd432a03a504831de!2sCrossFit%20Southie!5e1!3m2!1sen!2sus!4v1771955541380!5m2!1sen!2sus"
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10909.146600308768!2d-71.0576676!3d42.3349197!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e37a670d8f7ec5%3A0xd432a03a504831de!2sCrossFit%20Southie!5e1!3m2!1sen!2sus!4v1771955541380!5m2!1sen!2sus"
             width="100%"
             height="100%"
             style={{ border: 0 }}

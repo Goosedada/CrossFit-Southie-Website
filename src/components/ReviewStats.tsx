@@ -30,7 +30,7 @@ export const ReviewStats = () => (
 
         {/* CTA Button */}
         <a
-          href="https://www.google.com/maps/place/CrossFit+Southie/@42.3354755,-71.0684606,17z/data=!4m8!3m7!1s0x89e37a670d8f7ec5:0xd432a03a504831de!8m2!3d42.3354755!4d-71.0658857!9m1!1b1!16s%2Fg%2F11c2w4y5x4?entry=ttu&g_ep=EgoyMDI1MDUxMi4wIKXMDSoASAFQAw%3D%3D"
+          href="https://www.google.com/maps/place/CrossFit+Southie/@42.3349197,-71.0576676,17z/data=!4m8!3m7!1s0x89e37a670d8f7ec5:0xd432a03a504831de!8m2!3d42.3349197!4d-71.0576676!9m1!1b1!16s%2Fg%2F11c2w4y5x4?entry=ttu&g_ep=EgoyMDI1MDUxMi4wIKXMDSoASAFQAw%3D%3D"
           target="_blank"
           rel="noopener noreferrer"
           className="ml-4 px-6 py-3 font-bold uppercase tracking-wide text-sm transition-all hover:scale-105 text-white"
