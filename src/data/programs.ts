@@ -51,16 +51,38 @@ export const programs: Program[] = [
       { q: 'What happens at my first class?', a: 'Your first class is a complimentary intro session. Arrive 5 to 10 minutes early, wear workout gear and bring a water bottle.' },
       { q: 'How much does CrossFit cost?', a: 'CROSSFIT + STRIVE memberships start at $149 a month and include STRIVE classes too. See the pricing page for all options.' },
     ],
-    image: '/imgs/crossfit-front-squats.jpg',
-    imagePosition: '50% 72%',
+    image: '/imgs/fundamentals.jpg',
     isFlagship: true
   },
   {
     name: 'STRIVE HYROX',
     slug: 'hyrox',
     parent: 'strive',
-    shortDescription: 'The world series of fitness racing. High-volume cardio and functional strength endurance.',
-    fullDescription: 'HYROX is the World Series of Fitness Racing. Train for competition with running and functional exercises combined. Ideal for athletes preparing for HYROX events. This program combines endurance running with functional fitness exercises in a race format. Whether you are looking to compete in HYROX events or simply improve your overall conditioning, this program will push you to new limits.',
+    shortDescription: 'Running plus functional strength in a race format. Train for a HYROX event or just get fitter.',
+    fullDescription: 'Train for the world series of fitness racing.\nSTRIVE HYROX combines running with functional exercises like sled pushes, sandbag lunges and wall balls. Whether you are signed up for a HYROX race or just want serious endurance and conditioning, every class scales to you.',
+    seoDescription: 'STRIVE HYROX classes at our South Boston gym. Coached running and functional strength training for HYROX races. From $119 a month. Try a free class.',
+    sections: [
+      { heading: 'What is HYROX?', text: 'HYROX is a fitness race held around the world. Each race alternates running with functional workout stations, so it rewards both endurance and strength. Anyone can enter, from first-timers to elite athletes.' },
+      { heading: 'What you will do in class', text: 'Classes are coached and built around the kind of work you will see on race day:', list: [
+        'Running intervals to build race pace and endurance',
+        'Sleds, sandbags, wall balls and kettlebells',
+        'Rowing, ski erg and other machine work',
+        'Practice moving from running to stations and back while tired',
+      ] },
+      { heading: 'Who it is for', text: 'STRIVE HYROX suits anyone getting ready for a HYROX race, runners who want more strength, and anyone who likes hard, steady conditioning. There are no barbells or high-skill gymnastics, and every class is completely scalable.' },
+      { heading: 'Pricing', text: 'STRIVE HYROX is included in every STRIVE and CROSSFIT + STRIVE membership:', list: [
+        'STRIVE ONLY: $119 a month for 2 classes a week, $149 for 3, $175 unlimited',
+        'CROSSFIT + STRIVE: from $149 a month',
+        'STRIVE class packs: $99 for 5, $179 for 10, $299 for 20',
+        'Single drop-in class: $30',
+      ], link: { label: 'See all pricing', href: '/pricing/' } },
+      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
+    ],
+    faqs: [
+      { q: 'Do I have to sign up for a HYROX race?', a: 'No. Plenty of members take the class just for the conditioning.' },
+      { q: 'I am new to fitness. Can I still join?', a: 'Yes. Coaches scale the weights, distances and pace to you.' },
+      { q: 'What happens at my first class?', a: 'Your first class is a complimentary intro session. Arrive 5 to 10 minutes early, wear workout gear and running shoes, and bring a water bottle.' },
+    ],
     image: '/imgs/hyrox-sled.jpg',
     imagePosition: '50% 15%',
     photos: [
@@ -72,12 +94,27 @@ export const programs: Program[] = [
     slug: 'hiit',
     parent: 'strive',
     shortDescription: 'Our signature conditioning-focused program. Low skill, maximum effort, total sweat.',
-    fullDescription: 'STRIVE HIIT is high-intensity interval training that burns calories and improves cardiovascular fitness. Perfect for those new to fitness or looking for a fast-paced, effective workout. Classes feature a variety of exercises designed to maximize calorie burn and improve overall fitness in a supportive group environment.',
+    fullDescription: 'Low skill. Maximum effort. Total sweat.\nSTRIVE HIIT is coached high-intensity interval training that builds your heart and lung fitness and burns calories in a fast-paced group class. It is a great place to start if you are new to fitness.',
     seoDescription: 'STRIVE HIIT classes at our South Boston gym. Coached, scalable interval training with no barbells. From $119 a month. Try a free class.',
     sections: [
-      { heading: 'Who STRIVE HIIT is for', text: 'STRIVE HIIT suits anyone who wants a fast-paced, coached group workout at our South Boston gym, including people who are new to fitness. There are no barbells or high-skill gymnastics, and every class is completely scalable.' },
-      { heading: 'What a class trains', text: 'High-intensity interval training alternates hard efforts with recovery. Classes use a variety of exercises to build cardiovascular fitness, burn calories and improve overall conditioning, with a coach leading the group.', link: { label: 'See the class schedule', href: 'https://crossfitsouthie.sites.zenplanner.com/calendar.cfm' } },
-      { heading: 'HIIT class pricing', text: 'STRIVE ONLY memberships are $119 a month for 2 classes a week, $149 for 3 and $175 for unlimited. Each includes STRIVE HIIT, STRIVE Strength & Conditioning and STRIVE HYROX. CROSSFIT + STRIVE memberships, from $149 a month, include these classes too. Memberships are monthly and can be cancelled any time. STRIVE class packs are $99 for 5, $179 for 10 and $299 for 20, and a single drop-in class is $30.', link: { label: 'See all pricing', href: '/pricing/' } },
+      { heading: 'How a class works', text: 'High-intensity interval training alternates hard bursts of work with short recovery. A coach leads the group the whole way through.', list: [
+        'A warm-up to get you moving',
+        'Intervals using bikes, rowers, kettlebells, dumbbells and bodyweight moves',
+        'A cool-down so you leave feeling good',
+      ], link: { label: 'See the class schedule', href: 'https://crossfitsouthie.sites.zenplanner.com/calendar.cfm' } },
+      { heading: 'Why people love it', text: 'HIIT gets a lot done in a short time:', list: [
+        'Builds cardiovascular fitness and stamina',
+        'Burns calories and improves overall conditioning',
+        'Easy to learn: no barbells or high-skill gymnastics',
+        'The group and the coach keep you motivated',
+      ] },
+      { heading: 'Who it is for', text: 'Anyone who wants a fast-paced, coached workout, including people who are new to fitness or coming back after time off. Every class is completely scalable.' },
+      { heading: 'Pricing', text: 'STRIVE HIIT is included in every STRIVE and CROSSFIT + STRIVE membership:', list: [
+        'STRIVE ONLY: $119 a month for 2 classes a week, $149 for 3, $175 unlimited',
+        'CROSSFIT + STRIVE: from $149 a month',
+        'STRIVE class packs: $99 for 5, $179 for 10, $299 for 20',
+        'Single drop-in class: $30',
+      ], link: { label: 'See all pricing', href: '/pricing/' } },
       { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
@@ -93,16 +130,31 @@ export const programs: Program[] = [
     slug: 'ssc',
     parent: 'strive',
     shortDescription: 'Building lean muscle and improving athletic performance.',
-    fullDescription: 'STRIVE Strength & Conditioning is focused on building lean muscle, improving athletic performance, and enhancing overall fitness through structured strength training and conditioning. This program uses progressive overload and periodization to help you reach your strength and fitness goals.',
+    fullDescription: 'Get stronger, step by step.\nSTRIVE Strength & Conditioning is coached group strength training paired with conditioning. It builds lean muscle and athletic performance, without barbells or complicated lifts.',
     seoDescription: 'Coached strength and conditioning classes at our South Boston gym. Scalable, no barbells, from $119 a month. Try a free class.',
     sections: [
-      { heading: 'Who Strength & Conditioning is for', text: 'This class is for people who want structured, coached strength training in a group at our South Boston gym. There are no barbells or high-skill gymnastics, and every class is completely scalable.' },
-      { heading: 'How the training works', text: 'Workouts combine strength training with conditioning. Progressive overload means the challenge builds gradually as you get stronger, and periodization organizes training into phases, so you can build lean muscle and improve athletic performance.', link: { label: 'See the class schedule', href: 'https://crossfitsouthie.sites.zenplanner.com/calendar.cfm' } },
-      { heading: 'Strength class pricing', text: 'STRIVE ONLY memberships are $119 a month for 2 classes a week, $149 for 3 and $175 for unlimited. Each includes STRIVE HIIT, STRIVE Strength & Conditioning and STRIVE HYROX. CROSSFIT + STRIVE memberships, from $149 a month, include these classes too. Memberships are monthly and can be cancelled any time. STRIVE class packs are $99 for 5, $179 for 10 and $299 for 20, and a single drop-in class is $30.', link: { label: 'See all pricing', href: '/pricing/' } },
+      { heading: 'How the training works', text: 'Each class pairs strength work with conditioning, and the plan builds over time:', list: [
+        'Strength: dumbbells, kettlebells, sleds and bodyweight exercises',
+        'Conditioning: rowers, bikes and other machines to finish strong',
+        'Progressive overload: the challenge goes up gradually as you get stronger',
+        'Training phases: workouts are organized in blocks so you keep progressing',
+      ], link: { label: 'See the class schedule', href: 'https://crossfitsouthie.sites.zenplanner.com/calendar.cfm' } },
+      { heading: 'Who it is for', text: 'People who want structured, coached strength training in a group, including anyone who would rather skip Olympic lifting and high-skill gymnastics. There are no barbells, and every class is completely scalable.' },
+      { heading: 'What you can expect', text: 'Stick with it and you can expect to:', list: [
+        'Build lean muscle and get stronger',
+        'Move better in everyday life and in sports',
+        'Improve your conditioning at the same time',
+      ] },
+      { heading: 'Pricing', text: 'STRIVE Strength & Conditioning is included in every STRIVE and CROSSFIT + STRIVE membership:', list: [
+        'STRIVE ONLY: $119 a month for 2 classes a week, $149 for 3, $175 unlimited',
+        'CROSSFIT + STRIVE: from $149 a month',
+        'STRIVE class packs: $99 for 5, $179 for 10, $299 for 20',
+        'Single drop-in class: $30',
+      ], link: { label: 'See all pricing', href: '/pricing/' } },
       { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
-      { q: 'Do I need strength training experience?', a: 'No. All levels are welcome and every class scales to you.' },
+      { q: 'Do I need strength training experience?', a: 'No. All levels are welcome and coaches scale every class to you.' },
       { q: 'What happens at my first class?', a: 'Your first class is a complimentary intro session. Arrive 5 to 10 minutes early, wear workout gear and bring a water bottle.' },
       { q: 'Does the class use barbells?', a: 'No. STRIVE classes have no barbells or high-skill gymnastics.' },
     ],
@@ -113,27 +165,58 @@ export const programs: Program[] = [
     name: 'Fundamentals',
     slug: 'fundamentals',
     shortDescription: 'Build a foundation before joining regular classes. Learn proper movement patterns.',
-    fullDescription: 'Our Fundamentals program is a CrossFit program specifically designed for beginners to build a foundation before joining regular classes. This monthly course meets every Monday and Thursday at 7pm (except holidays). It teaches proper movement patterns, builds confidence, and prepares you for group fitness classes. You will learn the basics of weightlifting, gymnastics, and conditioning in a safe and supportive environment. Ideal for those new to CrossFit or high-intensity training.',
-    image: '/imgs/fundamentals.jpg'
+    fullDescription: 'The best way to start CrossFit.\nFundamentals is a small-group course for beginners. You learn the core movements safely, build confidence, and finish ready to join any class on the schedule.',
+    seoDescription: 'CrossFit Fundamentals in South Boston: a monthly beginner course, Mondays and Thursdays at 7pm, $99. Learn the movements with a coach.',
+    sections: [
+      { heading: 'When it meets', text: 'Fundamentals runs as a monthly course:', list: [
+        'Every Monday and Thursday at 7pm for the month (except holidays)',
+        'Small group with personal attention from a coach',
+        '$99 for the month',
+      ], link: { label: 'Sign up', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' } },
+      { heading: 'What you will learn', text: 'Each session builds on the last:', list: [
+        'The basic movements: squat, deadlift, press and pull',
+        'An introduction to Olympic weightlifting and gymnastics',
+        'Conditioning on rowers, bikes and more',
+        'How to scale any workout to your level',
+      ] },
+      { heading: 'Who it is for', text: 'Anyone new to CrossFit or high-intensity training, and anyone returning after a long break who wants to rebuild good habits. No experience needed.' },
+      { heading: 'After Fundamentals', text: 'When you finish, you will be ready for regular CrossFit classes. Fundamentals grads can join with a CROSSFIT + STRIVE membership, which also includes STRIVE classes.', link: { label: 'See membership pricing', href: '/pricing/' } },
+    ],
+    faqs: [
+      { q: 'Do I have to do Fundamentals before CrossFit classes?', a: 'It is optional, but it is the best way to learn the movements before joining a regular class.' },
+      { q: 'What if I miss a session?', a: 'Talk to your coach and we will help you catch up.' },
+      { q: 'Can I try a class first?', a: 'Yes. Your first class is a free intro session.' },
+    ],
+    image: '/imgs/crossfit-front-squats.jpg',
+    imagePosition: '50% 72%'
   },
   {
     name: 'PERSONAL TRAINING',
     slug: 'personal-training',
     shortDescription: 'Individualized programming and 1-on-1 attention for specific goals and accelerated results.',
-    fullDescription: 'Our Personal Training program offers one-on-one personalized coaching tailored to your specific fitness goals. Includes custom programming, nutrition guidance, and individual attention from our certified personal trainers. Whether you are looking to lose weight, build muscle, prepare for competition, or rehabilitate an injury, our trainers will create a customized plan to help you achieve your goals.',
+    fullDescription: 'Your goals. Your plan. Your coach.\nPersonal training gives you one-on-one coaching and a program built around you, whether you want to lose weight, build muscle, prepare for a competition or come back from an injury.',
     seoDescription: 'One-on-one personal training at our South Boston gym. Custom programming and nutrition guidance, $99 per session.',
     sections: [
-      { heading: 'Who personal training is for', text: 'One-on-one coaching at our South Boston gym for beginners who want individual attention, members working on a specific skill or lift, and anyone training toward a goal such as losing weight, building muscle or preparing for a competition.' },
-      { heading: "What's included", text: 'Each program is built around you, with one-on-one coaching, custom programming, nutrition guidance and individual attention from our trainers.', link: { label: 'Meet our coaches', href: '/team/' } },
-      { heading: 'Personal training pricing', text: 'Personal training is $99 per session.', link: { label: 'See all pricing', href: '/pricing/' } },
-      { heading: 'How to get started', text: 'Email info@crossfitsouthie.com and tell us your goals and the times that work for you.', link: { label: 'Email us', href: 'mailto:info@crossfitsouthie.com?subject=Personal%20Training' } },
+      { heading: "What's included", text: 'Every session is built around you:', list: [
+        'One-on-one coaching from an experienced trainer',
+        'Custom programming for your goals',
+        'Nutrition guidance',
+        'Individual attention on technique and form',
+      ], link: { label: 'Meet our coaches', href: '/team/' } },
+      { heading: 'Who it is for', text: 'Personal training is a great fit if you:', list: [
+        'Are new to training and want individual attention',
+        'Want to work on a specific skill or lift',
+        'Have a goal like losing weight, building muscle or preparing for a competition',
+        'Are returning from an injury and want a careful plan',
+      ] },
+      { heading: 'Pricing', text: 'Personal training is $99 per session.', link: { label: 'See all pricing', href: '/pricing/' } },
+      { heading: 'How to get started', text: 'Email info@crossfitsouthie.com with your goals and the times that work for you, and we will match you with a coach.', link: { label: 'Email us', href: 'mailto:info@crossfitsouthie.com?subject=Personal%20Training' } },
       { heading: 'Related one-on-one services', text: 'We also offer nutrition coaching with Coach Bobby Kasmire, and physical therapy with Carly Stote, DPT, whose practice is inside our gym.', link: { label: 'Physical therapy', href: '/programs/physical-therapy/' } },
       { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
-      { q: 'How much is a personal training session?', a: 'Sessions are $99 each.' },
-      { q: 'Is personal training good for beginners?', a: 'Yes. Your trainer builds the plan around your experience and goals.' },
       { q: 'How do I book a session?', a: 'Email info@crossfitsouthie.com to get set up.' },
+      { q: 'How much does personal training cost?', a: '$99 per session.' },
     ],
     image: '/imgs/personaltraining.jpg'
   },
@@ -141,9 +224,9 @@ export const programs: Program[] = [
     name: 'Nutrition Coaching',
     slug: 'nutrition-coaching',
     shortDescription: '1-on-1 nutrition coaching with Coach Bobby Kasmire. $99 consult or $225/month coaching.',
-    fullDescription: 'One-on-one nutrition coaching with Coach Bobby Kasmire, who holds a Bachelor of Science in Nutrition Sciences. Start with a one-time consult, or sign up for monthly 1:1 coaching.',
-    image: '/imgs/bobby.jpg',
-    imagePosition: '50% 15%',
+    fullDescription: 'Eat to support your training and your life.\nOne-on-one nutrition coaching with Coach Bobby Kasmire, who holds a Bachelor of Science in Nutrition Sciences. Start with a one-time consult, or get ongoing support with monthly 1:1 coaching.',
+    image: '/imgs/storefront.jpg',
+    imagePosition: '50% 60%',
     actions: [
       { label: 'BOOK A CONSULT', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' },
       { label: 'EMAIL US', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' },
@@ -151,8 +234,19 @@ export const programs: Program[] = [
     ],
     seoDescription: 'Nutrition coaching in South Boston with Coach Bobby Kasmire, B.S. in Nutrition Sciences. $99 consult or $225 per month 1:1 coaching.',
     sections: [
-      { heading: 'One-time consult: $99', text: 'A 45 to 60 minute session by video, phone or in person. You send a 3-day food log first, then get a written starting plan with 3 to 5 specific changes to start with, plus a follow-up email within a week.', link: { label: 'Book a consult', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' } },
-      { heading: '1:1 coaching: $225 per month', text: 'A 3-month minimum that includes an intake consult, a custom plan, a 15 to 20 minute check-in every week, and text and email support answered within one business day on weekdays. You also get help with grocery lists, meal ideas, and restaurant and travel strategies, and you finish with a month 3 plan you can follow on your own.', link: { label: 'Email us to start coaching', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' } },
+      { heading: 'One-time consult: $99', text: 'A good place to start if you want a clear plan:', list: [
+        '45 to 60 minutes by video, phone or in person',
+        'You send a 3-day food log beforehand',
+        'You get a written starting plan with 3 to 5 specific changes',
+        'Follow-up email within a week',
+      ], link: { label: 'Book a consult', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' } },
+      { heading: '1:1 coaching: $225 per month', text: 'Ongoing support to build habits that last (3-month minimum):', list: [
+        'Intake consult and a custom plan',
+        '15 to 20 minute check-in every week',
+        'Text and email support, answered within one business day on weekdays',
+        'Help with grocery lists, meal ideas, restaurants and travel',
+        'A month 3 plan you can follow on your own',
+      ], link: { label: 'Email us to start coaching', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' } },
       { heading: 'What to know first', text: 'This is general nutrition coaching. If you have a medical condition managed by diet, are pregnant, or have signs of disordered eating, we will refer you to your doctor or a registered dietitian.' },
     ],
     faqs: [
@@ -164,7 +258,7 @@ export const programs: Program[] = [
     name: 'Physical Therapy',
     slug: 'physical-therapy',
     shortDescription: 'Carly Stote, DPT: Strength and Sports Physical Therapy, inside our gym.',
-    fullDescription: 'Carly Stote, Doctor of Physical Therapy, runs her own practice, Strength and Sports Physical Therapy & Recovery Center, in the PT room at the back of CrossFit Southie.\n\nWhat To Expect\nPersonalized, one-on-one physical therapy focused on relieving pain, restoring movement and getting you back to the activities and sports you love.\n\nTreatments\nDry needling, Graston, cupping, soft tissue massage, active release techniques and joint mobilizations.\n\nInsurance\nThe practice accepts most insurances and also offers cash-based services and bodywork recovery options.',
+    fullDescription: 'Physical therapy, right inside the gym.\nCarly Stote, Doctor of Physical Therapy, runs her own practice, Strength and Sports Physical Therapy & Recovery Center, in the PT room at the back of CrossFit Southie.',
     image: '/imgs/carly.png',
     imagePosition: 'top',
     actions: [
@@ -172,13 +266,48 @@ export const programs: Program[] = [
       { label: 'PRACTICE WEBSITE', href: 'https://www.strengthandsportsptboston.com' },
       { label: 'MEET CARLY', href: '/coaches/carly-stote/' }
     ],
-    seoDescription: 'Physical therapy in South Boston with Carly Stote, DPT, of Strength and Sports Physical Therapy & Recovery Center, inside CrossFit Southie.'
+    seoDescription: 'Physical therapy in South Boston with Carly Stote, DPT, of Strength and Sports Physical Therapy & Recovery Center, inside CrossFit Southie.',
+    sections: [
+      { heading: 'What to expect', text: 'Personalized, one-on-one physical therapy focused on:', list: [
+        'Relieving pain',
+        'Restoring movement',
+        'Getting you back to the activities and sports you love',
+      ] },
+      { heading: 'Treatments', text: 'Depending on your needs, treatment can include:', list: [
+        'Dry needling',
+        'Graston',
+        'Cupping',
+        'Soft tissue massage',
+        'Active release techniques',
+        'Joint mobilizations',
+      ] },
+      { heading: 'Insurance', text: 'The practice accepts most insurances and also offers cash-based services and bodywork recovery options.', link: { label: 'Schedule an appointment', href: 'https://www.myclinicportal.com/?mcp=0732b5d89h0qqm9ip0&g=1' } },
+    ]
   },
   {
     name: 'STRIVE',
     slug: 'strive',
     shortDescription: 'HIIT, Strength & Conditioning and HYROX classes in one program.',
-    fullDescription: 'STRIVE is our program for people who want coached group training that builds conditioning, strength and endurance. One program gives you access to three types of classes: HIIT, Strength & Conditioning and HYROX.\n\nThree Ways To Train\nSTRIVE HIIT is our signature conditioning class: low skill, maximum effort. STRIVE Strength & Conditioning builds lean muscle and athletic performance through progressive strength training. STRIVE HYROX combines running with functional exercises to prepare you for fitness racing or simply improve your overall conditioning.\n\nMembership\nSTRIVE memberships include HIIT, Strength & Conditioning and HYROX classes, with 2x per week, 3x per week and unlimited options. They are monthly and can be cancelled at any time. CrossFit memberships also include access to these classes.',
+    fullDescription: 'Three ways to train. One membership.\nSTRIVE is coached group training for conditioning, strength and endurance. There are no barbells or high-skill gymnastics, and every class scales to you, so it works whether you are brand new or already fit.',
+    seoDescription: 'STRIVE group fitness classes in South Boston: HIIT, Strength & Conditioning and HYROX. No barbells, all levels. From $119 a month. Try a free class.',
+    sections: [
+      { heading: 'Choose your class', text: 'One membership gives you all three:', list: [
+        'STRIVE HIIT: our signature conditioning class. Low skill, maximum effort',
+        'STRIVE Strength & Conditioning: build lean muscle and athletic performance',
+        'STRIVE HYROX: running plus functional exercises to prepare for fitness racing',
+      ], link: { label: 'See the class schedule', href: 'https://crossfitsouthie.sites.zenplanner.com/calendar.cfm' } },
+      { heading: 'How STRIVE is different from CrossFit', text: 'STRIVE classes skip the barbells and high-skill gymnastics. You still get coaching, intensity and a great group, with movements that are quick to learn.' },
+      { heading: 'Memberships', text: 'Monthly memberships you can cancel at any time:', list: [
+        'STRIVE ONLY: $119 a month for 2 classes a week, $149 for 3, $175 unlimited',
+        'CROSSFIT + STRIVE: from $149 a month, includes CrossFit and STRIVE classes',
+        'Class packs: $99 for 5, $179 for 10, $299 for 20',
+      ], link: { label: 'See all pricing', href: '/pricing/' } },
+    ],
+    faqs: [
+      { q: 'Do I need experience?', a: 'No. All levels are welcome and every class scales to you.' },
+      { q: 'Can I mix different STRIVE classes?', a: 'Yes. Every STRIVE membership includes HIIT, Strength & Conditioning and HYROX.' },
+      { q: 'How do I try it?', a: 'Your first class is a free intro session. Book it online and arrive 5 to 10 minutes early.' },
+    ],
     image: '/imgs/strive-hiit-bikes.jpg',
     imagePosition: '50% 40%'
   }

@@ -73,6 +73,17 @@
 /strive-x/ /programs/strive/ 301
 /strive-strength-conditioning-ssc /programs/strive/ssc/ 301
 /strive-strength-conditioning-ssc/ /programs/strive/ssc/ 301
+# Old program and sign-up pages Google still shows
+/ignite /programs/strive/hiit/ 301
+/ignite/ /programs/strive/hiit/ 301
+/mobility /programs/strive/ 301
+/mobility/ /programs/strive/ 301
+/intro-class-sign-up /what-to-expect/ 301
+/intro-class-sign-up/ /what-to-expect/ 301
+/intro-class-signup /what-to-expect/ 301
+/intro-class-signup/ /what-to-expect/ 301
+/sign-up-for-our-newsletter / 301
+/sign-up-for-our-newsletter/ / 301
 # Any other old coach or about page (keep these last)
 # Travel WODs
 /travel-wods-weekly-strength /travel-wods/ 301

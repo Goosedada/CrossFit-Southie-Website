@@ -13,8 +13,9 @@ export const Community = () => (
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
         <div className="aspect-square overflow-hidden group">
           <img loading="lazy" decoding="async"
-            src="/imgs/buddyruns.jpg"
-            alt="Community workout"
+            src="/imgs/community-garage-door.jpg"
+            alt="CrossFit Southie members flexing in front of the gym's garage door"
+            style={{ objectPosition: '50% 60%' }}
             className="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500"
           />
         </div>
