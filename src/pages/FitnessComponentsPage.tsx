@@ -61,6 +61,10 @@ export const FitnessComponentsPage = () => {
           <p className="text-lg mb-8" style={body}>
             At CrossFit Southie we are constantly working toward all 10 components, which creates a more fit, well balanced individual. Our program is designed to touch on all of these physical skills each week, so do not avoid the workouts and movements you are not good at. Take a long, hard look at this list, work hard on any areas where you are lacking, and your overall fitness will reap the benefits.
           </p>
+          <p className="text-lg mb-8" style={body}>
+            You can also train endurance, strength and conditioning in our STRIVE program, with HIIT, Strength &amp; Conditioning and HYROX classes.{' '}
+            <Link to="/programs/strive/" className="underline font-bold" style={{ color: '#dc2626' }}>See STRIVE classes</Link>
+          </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a href="https://crossfitsouthie.sites.zenplanner.com/freeTrial.cfm" className="px-8 py-4 font-bold tracking-wide text-center text-white" style={{ backgroundColor: '#dc2626' }}>
               TRY A FREE CLASS
