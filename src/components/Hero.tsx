@@ -4,9 +4,9 @@ export const Hero = () => (
       <div
         className="w-full h-full opacity-60"
         style={{
-          backgroundImage: `url('/imgs/hero.jpg')`,
+          backgroundImage: `url('/imgs/hero-road-race.jpg')`,
           backgroundSize: 'cover',
-          backgroundPosition: 'center'
+          backgroundPosition: 'center 60%'
         }}
       />
       <div className="absolute inset-0" style={{

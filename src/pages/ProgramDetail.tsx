@@ -145,6 +145,15 @@ export const ProgramDetail = () => {
           </div>
         </section>
       )}
+      {program.photos && (
+        <section className="pb-20 px-4" style={{ backgroundColor: '#0c1322' }}>
+          <div className="max-w-xl mx-auto grid gap-4">
+            {program.photos.map((photo) => (
+              <img key={photo.src} src={photo.src} alt={photo.alt} loading="lazy" decoding="async" className="w-full aspect-square object-cover rounded-lg" />
+            ))}
+          </div>
+        </section>
+      )}
       {children.length > 0 && (
         <section className="pb-20 px-4" style={{ backgroundColor: '#0c1322' }}>
           <div className="max-w-6xl mx-auto">
