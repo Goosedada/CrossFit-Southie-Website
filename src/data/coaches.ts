@@ -187,6 +187,19 @@ export const coaches = [
     }
   },
   {
+    name: 'Julie McKenna',
+    slug: 'julie-mckenna',
+    role: 'Coach',
+    image: '/imgs/julie-mckenna.jpg',
+    photos: [
+      { src: '/imgs/coaches/julie-havasu.jpg', alt: 'Coach Julie McKenna in front of a waterfall' },
+      { src: '/imgs/coaches/julie-snowboard.jpg', alt: 'Coach Julie McKenna snowboarding in the mountains' },
+    ],
+    bio: "If you've been around Southie for any amount of time, you already know Julie. She's a longtime member, super social and basically friends with everyone in the gym, and now she's made the jump from member to coach!\n\nShe's a former college soccer player, marathoner, triathlete, snowboarder, handstand-walking CrossFitter and apparently a brainiac who read 151 books last year. More importantly, she loves fitness, loves people, and loves this community. She's the type of person who will be in your corner, cheer you on when you PR, and make sure you're having a great time along the way.\n\nWhich classes do you currently coach?\n\nWednesdays 6am SSC\n\nWhat is your favorite part of being a CrossFit Coach?\n\nMeeting new people! I'm very much an extrovert and love to talk to people and learn about them. Also it's so exciting seeing people unlock new skills or get PRs and being able to be their personal cheerleader.\n\nWhat is your favorite WOD and Movement?\n\nBurpees or box jumps (even though I do fall more than I should), but not burpee box jumps. Also, I really enjoy squatting and snatching.\n\nTell us your athletic background!\n\nI grew up doing a mix of gymnastics, swimming, snowboarding and soccer. I continued my soccer career through college at Wentworth. Now I've transitioned more into marathons and triathlons. I've done 2 World Major Marathons (Boston and Berlin) and am planning on doing Ironman Lake Placid in July 2027!\n\nGive us a small piece of advice for newbies and veteran athletes\n\nFor newbies, don't be afraid to ask for help or to scale! And don't be intimidated by some of the more complex movements and gymnastics, you'll get them in time. For vets and everyone, PLEASE do your mobility, stretch, and take care of your body. Sincerely, someone who's had a lot of injuries.\n\nAny fun facts that most people don't know about you?\n\nI read 151 books last year!\n\nWhat do you enjoy about the CrossFit community and the CFS community?\n\nI love seeing people invest in themselves and others. The shared suffering of a WOD really bonds people and pushes them to do their best. Specifically for Southie, it's the people. We have such a diverse group of members, and I've made so many amazing friends from the gym that I'll have for a lifetime.",
+    certifications: [],
+    achievements: ['Longtime CrossFit Southie member', 'College soccer at Wentworth', 'Boston and Berlin Marathon finisher', 'Training for Ironman Lake Placid (July 2027)', 'Wednesdays 6am SSC']
+  },
+  {
     name: 'Daniela Bitto',
     slug: 'daniela-bitto',
     role: 'Coach',

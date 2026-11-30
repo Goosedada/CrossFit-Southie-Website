@@ -91,6 +91,7 @@ export const CoachDetail = () => {
       <section className="py-16 px-4" style={{ backgroundColor: '#141b2b' }}>
         <div className="max-w-4xl mx-auto">
           <div className="grid md:grid-cols-2 gap-8">
+            {coach.certifications.length > 0 && (
             <div>
               <h3 className="text-xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Certifications</h3>
               <ul className="space-y-2">
@@ -102,6 +103,7 @@ export const CoachDetail = () => {
                 ))}
               </ul>
             </div>
+            )}
             {coach.achievements && coach.achievements.length > 0 && (
               <div>
                 <h3 className="text-xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Achievements</h3>
