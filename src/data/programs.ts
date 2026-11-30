@@ -48,8 +48,8 @@ export const programs: Program[] = [
     sections: [
       { heading: 'Who STRIVE HIIT is for', text: 'STRIVE HIIT suits anyone who wants a fast-paced, coached group workout at our South Boston gym, including people who are new to fitness. There are no barbells or high-skill gymnastics, and every class is completely scalable.' },
       { heading: 'What a class trains', text: 'High-intensity interval training alternates hard efforts with recovery. Classes use a variety of exercises to build cardiovascular fitness, burn calories and improve overall conditioning, with a coach leading the group.', link: { label: 'See the class schedule', href: 'https://crossfitsouthie.sites.zenplanner.com/calendar.cfm' } },
-      { heading: 'HIIT class pricing', text: 'STRIVE ONLY memberships are $119 a month for 2 classes a week, $149 for 3 and $175 for unlimited. Each includes STRIVE HIIT, STRIVE Strength & Conditioning and STRIVE HYROX. CROSSFIT + STRIVE memberships, from $149 a month, include these classes too. Memberships are monthly and can be cancelled any time. STRIVE class packs are $99 for 5, $179 for 10 and $299 for 20, and a single drop-in class is $30.', link: { label: 'See all pricing', href: '/pricing' } },
-      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact' } },
+      { heading: 'HIIT class pricing', text: 'STRIVE ONLY memberships are $119 a month for 2 classes a week, $149 for 3 and $175 for unlimited. Each includes STRIVE HIIT, STRIVE Strength & Conditioning and STRIVE HYROX. CROSSFIT + STRIVE memberships, from $149 a month, include these classes too. Memberships are monthly and can be cancelled any time. STRIVE class packs are $99 for 5, $179 for 10 and $299 for 20, and a single drop-in class is $30.', link: { label: 'See all pricing', href: '/pricing/' } },
+      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
       { q: 'Do I need to be in shape to start?', a: 'No. All levels are welcome and every class scales to you.' },
@@ -69,8 +69,8 @@ export const programs: Program[] = [
     sections: [
       { heading: 'Who Strength & Conditioning is for', text: 'This class is for people who want structured, coached strength training in a group at our South Boston gym. There are no barbells or high-skill gymnastics, and every class is completely scalable.' },
       { heading: 'How the training works', text: 'Workouts combine strength training with conditioning. Progressive overload means the challenge builds gradually as you get stronger, and periodization organizes training into phases, so you can build lean muscle and improve athletic performance.', link: { label: 'See the class schedule', href: 'https://crossfitsouthie.sites.zenplanner.com/calendar.cfm' } },
-      { heading: 'Strength class pricing', text: 'STRIVE ONLY memberships are $119 a month for 2 classes a week, $149 for 3 and $175 for unlimited. Each includes STRIVE HIIT, STRIVE Strength & Conditioning and STRIVE HYROX. CROSSFIT + STRIVE memberships, from $149 a month, include these classes too. Memberships are monthly and can be cancelled any time. STRIVE class packs are $99 for 5, $179 for 10 and $299 for 20, and a single drop-in class is $30.', link: { label: 'See all pricing', href: '/pricing' } },
-      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact' } },
+      { heading: 'Strength class pricing', text: 'STRIVE ONLY memberships are $119 a month for 2 classes a week, $149 for 3 and $175 for unlimited. Each includes STRIVE HIIT, STRIVE Strength & Conditioning and STRIVE HYROX. CROSSFIT + STRIVE memberships, from $149 a month, include these classes too. Memberships are monthly and can be cancelled any time. STRIVE class packs are $99 for 5, $179 for 10 and $299 for 20, and a single drop-in class is $30.', link: { label: 'See all pricing', href: '/pricing/' } },
+      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
       { q: 'Do I need strength training experience?', a: 'No. All levels are welcome and every class scales to you.' },
@@ -95,30 +95,30 @@ export const programs: Program[] = [
     seoDescription: 'One-on-one personal training at our South Boston gym. Custom programming and nutrition guidance, $99 per session.',
     sections: [
       { heading: 'Who personal training is for', text: 'One-on-one coaching at our South Boston gym for beginners who want individual attention, members working on a specific skill or lift, and anyone training toward a goal such as losing weight, building muscle or preparing for a competition.' },
-      { heading: "What's included", text: 'Each program is built around you, with one-on-one coaching, custom programming, nutrition guidance and individual attention from our trainers.', link: { label: 'Meet our coaches', href: '/team' } },
-      { heading: 'Personal training pricing', text: 'Personal training is $99 per session.', link: { label: 'See all pricing', href: '/pricing' } },
+      { heading: "What's included", text: 'Each program is built around you, with one-on-one coaching, custom programming, nutrition guidance and individual attention from our trainers.', link: { label: 'Meet our coaches', href: '/team/' } },
+      { heading: 'Personal training pricing', text: 'Personal training is $99 per session.', link: { label: 'See all pricing', href: '/pricing/' } },
       { heading: 'How to get started', text: 'Email info@crossfitsouthie.com and tell us your goals and the times that work for you.', link: { label: 'Email us', href: 'mailto:info@crossfitsouthie.com?subject=Personal%20Training' } },
-      { heading: 'Related one-on-one services', text: 'We also offer nutrition coaching with Coach Bobby Kasmire, and physical therapy with Carly Stote, DPT, whose practice is inside our gym.', link: { label: 'Physical therapy', href: '/programs/physical-therapy' } },
-      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact' } },
+      { heading: 'Related one-on-one services', text: 'We also offer nutrition coaching with Coach Bobby Kasmire, and physical therapy with Carly Stote, DPT, whose practice is inside our gym.', link: { label: 'Physical therapy', href: '/programs/physical-therapy/' } },
+      { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
       { q: 'How much is a personal training session?', a: 'Sessions are $99 each.' },
       { q: 'Is personal training good for beginners?', a: 'Yes. Your trainer builds the plan around your experience and goals.' },
       { q: 'How do I book a session?', a: 'Email info@crossfitsouthie.com to get set up.' },
     ],
-    image: '/imgs/personaltraining.png'
+    image: '/imgs/personaltraining.jpg'
   },
   {
     name: 'Nutrition Coaching',
     slug: 'nutrition-coaching',
     shortDescription: '1-on-1 nutrition coaching with Coach Bobby Kasmire. $99 consult or $225/month coaching.',
     fullDescription: 'One-on-one nutrition coaching with Coach Bobby Kasmire, who holds a Bachelor of Science in Nutrition Sciences. Start with a one-time consult, or sign up for monthly 1:1 coaching.',
-    image: '/imgs/bobby.png',
+    image: '/imgs/bobby.jpg',
     imagePosition: '50% 15%',
     actions: [
       { label: 'BOOK A CONSULT', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' },
       { label: 'EMAIL US', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' },
-      { label: 'MEET BOBBY', href: '/coaches/bobby-kasmire' }
+      { label: 'MEET BOBBY', href: '/coaches/bobby-kasmire/' }
     ],
     seoDescription: 'Nutrition coaching in South Boston with Coach Bobby Kasmire, B.S. in Nutrition Sciences. $99 consult or $225 per month 1:1 coaching.',
     sections: [
@@ -141,7 +141,7 @@ export const programs: Program[] = [
     actions: [
       { label: 'SCHEDULE PT', href: 'https://www.myclinicportal.com/?mcp=0732b5d89h0qqm9ip0&g=1' },
       { label: 'PRACTICE WEBSITE', href: 'https://www.strengthandsportsptboston.com' },
-      { label: 'MEET CARLY', href: '/coaches/carly-stote' }
+      { label: 'MEET CARLY', href: '/coaches/carly-stote/' }
     ],
     seoDescription: 'Physical therapy in South Boston with Carly Stote, DPT, of Strength and Sports Physical Therapy & Recovery Center, inside CrossFit Southie.'
   },
@@ -157,7 +157,7 @@ export const programs: Program[] = [
 
 // Programs with a parent live under it, e.g. /programs/strive/hyrox
 export const programPath = (program: { slug: string; parent?: string }) =>
-  program.parent ? `/programs/${program.parent}/${program.slug}` : `/programs/${program.slug}`
+  program.parent ? `/programs/${program.parent}/${program.slug}/` : `/programs/${program.slug}/`
 
 export const subPrograms = (slug: string) => programs.filter((p) => p.parent === slug)
 

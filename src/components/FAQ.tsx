@@ -96,14 +96,14 @@ export const FAQ = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              to="/contact"
+              to="/contact/"
               className="px-8 py-3 font-bold uppercase tracking-wide text-sm transition-all hover:scale-105 text-white"
               style={{ backgroundColor: '#232a3a', fontFamily: "'Space Grotesk', sans-serif" }}
             >
               Contact Us
             </Link>
             <Link
-              to="/what-to-expect"
+              to="/what-to-expect/"
               className="px-8 py-3 font-bold uppercase tracking-wide text-sm transition-all hover:scale-105 text-white"
               style={{ backgroundColor: '#dc2626', fontFamily: "'Space Grotesk', sans-serif" }}
             >

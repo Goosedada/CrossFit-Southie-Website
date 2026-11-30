@@ -3,7 +3,7 @@ export const coaches = [
     name: 'Chris Gosler',
     slug: 'chris-gosler',
     role: 'Head Coach',
-    image: '/imgs/chris-gosler.png',
+    image: '/imgs/chris-gosler.jpg',
     bio: 'Chris Gosler began his career as a personal trainer immediately upon earning his B.S. in Kinesiology from the University of Massachusetts Amherst. As a lifelong lover of both sport and fitness, he immediately fell in love when he discovered CrossFit. With 17+ years of experience, he has helped clients of all ages and abilities learn real-world fitness.\n\nGosler states that fitness has helped push him to excel in life outside of the gym, making him a better father, husband, co-worker, and friend. He expresses gratitude for being able to do what he loves each day, noting that Monday is still his favorite day of the week and he gets excited to wake up at 4am to come to work.\n\nHe has actively managed CrossFit Southie since its opening in 2010. Under his leadership, the gym has grown to occupy 10,000 square feet of space with a membership reaching as high as 550 members and upwards of 14 classes a day.',
     certifications: ['CrossFit Level 3', 'NASM Performance Enhancement Specialist', 'NASM Certified Personal Trainer', 'NASM Corrective Exercise Specialist', 'ACSM Certified Personal Trainer', 'USA Weightlifting', 'CrossFit Olympic Weightlifting', 'CrossFit Powerlifting', 'CrossFit Nutrition'],
     achievements: ['2024 CrossFit Games - 97th Place (40-44 Age Division)', '2023 CrossFit Games - 232nd Place (35-39 Age Division)', '2022 CrossFit Games - 117th Place (35-39 Age Division)', '2021 CrossFit Games - 70th Place (35-39 Age Division)', '2019 CrossFit Games - 89th Place (35-39 Age Division)']
@@ -12,7 +12,7 @@ export const coaches = [
     name: 'Bobby Kasmire',
     slug: 'bobby-kasmire',
     role: 'Head Coach | Nutrition Consultant',
-    image: '/imgs/bobby.png',
+    image: '/imgs/bobby.jpg',
     bio: 'Which classes do you currently coach?\n\nTuesdays 7pm\n\nHow many years have you been doing CrossFit?\n\nI Started Crossfit in August of 2018!\n\nWhat\'s your favorite part of being a CrossFit coach?\n\nThe human connection without a doubt. Through coaching Crossfit, I\'ve been extremely fortunate to have crossed paths with so many incredible people, including some I can now call lifelong friends!\n\nFavorite WOD and favorite movement?\n\nI don\'t necessarily have a favorite WOD, but any WOD that has the assault bike in it, I love (crazy, I know). Otherwise, my favorite movements would have to be Hang Power Cleans and Double Unders!\n\nAthletic/sports background?\n\nI played basketball throughout high school, and this past year I decided to get into running, and just recently completed my first marathon!\n\nOne piece of advice for newbies and one for veteran athletes?\n\nI\'d challenge anyone regardless of experience to try to come into class without looking at what the WOD is beforehand, even if it\'s only one time a week. There have been so many times where if a WOD had a movement I wasn\'t particularly good at, I\'d feel intimidated and wouldn\'t show up to the gym. Showing up without knowing the WOD forced me to work on the movements I wasn\'t great at, and I realized it wasn\'t as scary as I thought!\n\nFun fact most people don\'t know about you?\n\nIn 2020 as a Sophomore in College, I started a Tiktok account and was lucky enough to have grown my account to over 300,000 followers! Drop a follow if you\'re interested hahaha- @bobbykazz\n\nWhat do you love about the CrossFit community in general and our gym\'s community specifically?\n\nThis has been the case with most boxes I\'ve been to, but specifically for CFS, how welcoming everyone has been! So many members took the initiative to walk up and introduce themselves when they recognized I was new to the gym. It\'s felt incredibly effortless to feel involved in the community and I think that\'s amazing.',
     certifications: ['B.S. in Nutrition Sciences', 'CF-L1', 'Bergener Strength L-2', 'CPR First Aid/AED Instructor'],
     achievements: ['TikTok following of 300,000+', 'First marathon completed', 'Tuesdays 7pm coach']
@@ -21,7 +21,7 @@ export const coaches = [
     name: 'LeLe Xavier',
     slug: 'lele-xavier',
     role: 'Head Coach',
-    image: '/imgs/lele.png',
+    image: '/imgs/lele.jpg',
     bio: 'LeLe Xavier is a dedicated CrossFit coach at CrossFit Southie known for her leadership and determination. She embodies a "how will you know if you don\'t try" attitude. She was born and raised in Brazil!\n\nShe started CrossFit in 2012 and officially became a coach in 2022. She also coaches at STRIVE Norwell & Duxbury.',
     certifications: ['CrossFit Level 1', 'CrossFit Level 2', 'CrossFit Gymnastics'],
     achievements: ['Completed The CrossFit Southie intern program', '5 Years of Cardio Kickboxing', 'Blue Strip belt in Taekwondo', '2 Full Marathons', '18 Half Marathons']
@@ -30,7 +30,7 @@ export const coaches = [
     name: 'Amy Gosler',
     slug: 'amy-gosler',
     role: 'Programmer',
-    image: '/imgs/amy.png',
+    image: '/imgs/amy.jpg',
     bio: 'Amy Gosler is the programmer at CrossFit Southie, designing the workout programming that keeps athletes progressing and challenged. Her strategic approach to programming ensures balanced development across all fitness domains.',
     certifications: ['CrossFit Level 3', 'Precision Nutrition Level 1'],
     achievements: []
@@ -48,16 +48,16 @@ export const coaches = [
     name: 'Sebastian Buhaley',
     slug: 'sebastian-buhaley',
     role: 'Head Coach',
-    image: '/imgs/sebastian.png',
+    image: '/imgs/sebastian.jpg',
     bio: 'Sebastian Buhaley is a dedicated fitness coach and accomplished endurance athlete born and raised in Cleveland, Ohio. His running journey began at age ten. He joined CrossFit Southie in January 2012 and has been an integral member of the community since.\n\nHe has been coaching athletes for more than ten years and finds his proudest moments when his athletes achieve personal records.',
     certifications: ['CrossFit Level 1', 'CrossFit Endurance', 'First Aid/CPR'],
     achievements: ['First marathon at age 18', '5k: 16:38', 'Founding member of Boston Brunch Runners', 'Has his own workout named after him in the November Project']
   },
   {
     name: 'Shanna Scafuri',
-    slug: 'shannon-scafuri',
+    slug: 'shanna-scafuri',
     role: 'Coach',
-    image: '/imgs/shannon.png',
+    image: '/imgs/shannon.jpg',
     bio: "Background\n\nI have been coaching fitness classes most of my adult life. In college, I taught Spin classes at a local community center and immediately loved the vibe of leading a class. In 2016, I started my own HIIT class called Sweat with Shan and trained both corporate and personal training clients. From 2019-2022 I was a Strength & Conditioning Coach at another local gym, before coming over to CFS. I am passionate about making CrossFit and general fitness accessible to everyone and I truly believe the benefits of exercise pay dividends both mentally and physically!\n\nCertifications\n\nB.S. Exercise Science, CF L-1, Certified Functional Strength Coach, TRX Instructor Certification\n\nClasses I currently coach?\n\nI coach Wednesday at 8:00am and cover wherever is needed during the week!\n\nYears as a Crossfitter?\n\nI started CrossFit almost 3 years ago in the spring of 2022.\n\nYour favorite part of being a CrossFit coach?\n\nWelcoming new people in is definitely a highlight and seeing members progress and get more confident in themselves.\n\nFavorite WOD and Movement?\n\nI love Wes, it's a good long grind. In that same vein, I am a big fan of strict pull-ups and love some pistols!\n\nAthletic background?\n\nI played tennis, lacrosse and ran cross country and track growing up.\n\nAdvice for Newbies and Veterans:\n\nStrength is a privilege. Most people will never take advantage or have access to what we do each day at CFS. Try to appreciate all that your body does for you!\n\nFun Fact:\n\nThere are freckles in my eyes.\n\nWhat I enjoy about the CFS Community:\n\nIt's the people in the CFS community that help me show up each day! Through the ups and downs of life, I really enjoy having familiar faces and having so many wonderful friends to workout with at CFS.\n\nWhat do you do for work?\n\nI'm the Executive Assistant to the Chief HR Officer and the Chief Financial Officer at Beam Therapeutics in Cambridge.\n\nHobbies?\n\nI love to hike, do some Yoga and thrift all of my cool oversized tees.",
     certifications: ['B.S. Exercise Science', 'CF L-1', 'Certified Functional Strength Coach', 'TRX Instructor Certification'],
     achievements: ['Former Strength & Conditioning Coach 2019-2022', 'Founder of Sweat with Shan HIIT class', 'Wednesday 8am coach', 'Started CrossFit spring 2022']
@@ -66,7 +66,7 @@ export const coaches = [
     name: 'Hallie Campbell',
     slug: 'hallie-campbell',
     role: 'Coach',
-    image: '/imgs/hailey.png',
+    image: '/imgs/hailey.jpg',
     bio: 'What\'s your favorite part of being a CrossFit coach?\n\nBeing able to connect with the athletes in our community and push them to do their best in the workout and see their growth.\n\nCoaching background?\n\nI\'ve been coaching swimming for the past 7 years and am now a full time coach for the club team Mystic Swimming in Malden, along with the assistant coach of the High School team Mystic Valley Charter School.\n\nFavorite movements?\n\nDefinitely the bike and wall balls. Both are super challenging but I love to feel the burn and push through it!\n\nAthletic background?\n\nQuinnipiac University - D1 Women\'s Lacrosse, and Bryant University - D1 Women\'s Swimming.\n\nFun fact?\n\nI have the same initials as my Dad!\n\nAdvice for newbies and veteran athletes?\n\nDon\'t ever be afraid or ashamed to scale. It is totally okay to do whatever feels best for you on the day. You just showing up at the gym is already making you better!\n\nWhat do you enjoy about the community?\n\nEveryone is so nice and supportive. You always have someone to push you no matter what class you take.',
     certifications: ['Swimming Coach'],
     achievements: ['D1 Women\'s Lacrosse - Quinnipiac University', 'D1 Women\'s Swimming - Bryant University', '7 years swimming coaching experience']
@@ -85,11 +85,11 @@ export const coaches = [
     achievements: ['CrossFit since 2011', 'Coaching since 2018', 'CrossFit OG', 'Mondays 7AM and 8AM']
   },
   {
-    name: 'Tom Kuchenruether',
-    slug: 'tom-kuchenruether',
+    name: 'Tom Kuchenreuther',
+    slug: 'tom-kuchenreuther',
     role: 'Coach',
     image: '/imgs/tom-run.jpg',
-    bio: 'Tom Kuchenruether is a long-time coach at CrossFit Southie. He started CrossFit in May 2011 and started coaching at Southie in 2016.\n\nHe brings commitment both in and outside of the gym, frequently attending social events and helping outside of class when needed. He grew up in New Jersey and works in Technology.',
+    bio: 'Tom Kuchenreuther is a long-time coach at CrossFit Southie. He started CrossFit in May 2011 and started coaching at Southie in 2016.\n\nHe brings commitment both in and outside of the gym, frequently attending social events and helping outside of class when needed. He grew up in New Jersey and works in Technology.',
     certifications: ['CrossFit Level 2', 'CrossFit Level 1', 'CrossFit Specialty Course: Aerobic Capacity', 'BS Management Information Systems'],
     achievements: ['13+ years of CrossFit experience', '8+ years coaching', 'Active participant in Southie Showdown']
   },
@@ -106,7 +106,7 @@ export const coaches = [
     name: 'Jake Medina',
     slug: 'jake-medina',
     role: 'Coach',
-    image: '/imgs/jake.png',
+    image: '/imgs/jake.jpg',
     bio: "Which classes do you currently coach?\n\nMonday 6am!\n\nHow many years have you been a Crossfitter?\n\nAbout 7 years, I think I went to an intro class sometime in 2019.\n\nYour favorite part of being a CrossFit coach?\n\nI enjoy being able to share tips or advice that I've learned over the years that might help other athletes improve.\n\nYour Favorite WOD and Movement?\n\nNot sure about an exact WOD, but anything with heavy power cleans and toes to bar are my go to. Favorite movement is probably the snatch.\n\nAthletic and fitness background?\n\nI wrestled in high school and then did mostly bodybuilding workouts.\n\nSmall piece of advice for Newbies and/or Veteran athletes?\n\nThere will always be something to improve on, but enjoy the process and it will click eventually.\n\nFun Fact, most people don't know about you?\n\nI'm from a large family, I'm the 4th out of 10.\n\nWhat do you enjoy about the CrossFit Community and the CFS community?\n\nCFS has always been a welcoming and friendly environment, people always show up to work hard.",
     certifications: [],
     achievements: ['Monday 6am coach', '7 years of CrossFit experience']
@@ -133,16 +133,16 @@ export const coaches = [
     name: 'Luke Curtin',
     slug: 'luke-curtin',
     role: 'Coach',
-    image: '/imgs/luke.png',
+    image: '/imgs/luke.jpg',
     bio: 'Background\n\nI recently graduated from Skidmore College with a Bachelor of Science in Management and Business, along with a minor in Entrepreneurship, where I was also a member of the Varsity Lacrosse team. I got into CrossFit while working under Head Strength Coach Matt Chatham, who introduced me to FITERNITY Gym in Cohoes, New York. FITERNITY is an incredible gym with high-level athletes and coaches who genuinely care about your fitness and overall well-being. The training environment was competitive but welcoming, and the coaches were fully invested in helping everyone improve.\n\nThat same summer, while interning in Boston, two CrossFit Southie members — Will Hutchinson and Sarah Olick-Sutphen, who were friends of my brother—encouraged me to drop in for a class. I took their advice, and after just one visit, I knew it was a place I wanted to be a part of.\n\nCoaching Experience\n\nAt Skidmore, I coached hundreds of varsity athletes as an assistant strength and conditioning coach and helped create the college\'s first CrossFit-style WOD Club. As the head of this club, I posted daily workouts, hosted weekly mobility sessions for varsity athletes, and ran coaching clinics to help athletes develop new skills and movements.\n\nClasses I currently coach?\n\nTuesday at 7PM\n\nYears as a CrossFitter?\n\n2 years\n\nMy favorite part of being a CrossFit coach?\n\nMy favorite part of being a CrossFit coach is watching athletes achieve goals they once thought were out of reach. There\'s nothing more rewarding than helping someone turn a weakness into a strength—seeing that moment when hard work pays off, and they realize they\'re capable of more than they ever believed.\n\nFavorite WODs:\n\nOMAR - I love burpees and have a love-hate relationship with thrusters, which makes Omar a perfect mix.\n\nDT – DT is just mentally tough. I love barbell workouts, and this one really builds mental toughness when you\'re under fatigue.\n\nFavorite Movements:\n\nBurpees - Burpees are my favorite movement. All you have to do is stand up. It\'s the ultimate test of body control and grit — you just have to keep getting up.\n\nAthletic background:\n\nBelmont Hill School – Football, Lacrosse, Wrestling\n\nSkidmore College - Lacrosse: Face-off specialist for Skidmore College Men\'s Lacrosse.\n\nAdvice for Newbies:\n\nAsk questions and stay curious — the more you learn from experienced athletes and coaches, the faster you\'ll grow. No one starts perfect, but effort and humility go a long way.\n\nAdvice for Veterans:\n\nNever stop working on your weaknesses. There\'s always something to improve — mobility, mindset, or a specific skill.\n\nFun Fact:\n\nI once hit a hole-in-one playing golf.\n\nWhat I enjoy about the CFS Community:\n\nWhat I enjoy most about the CFS community is how supportive and close-knit it is. Whether you\'re chasing a PR or just trying to get through a tough workout, there\'s always someone cheering you on. It really does feel like a family. No matter where you are in your fitness journey, you always feel like you belong.',
     certifications: ['CrossFit Level 1 (CF-L1)', 'CrossFit Programming Course', 'CrossFit Anatomy Course', 'CrossFit Judges Course', 'CPR & AED Certification'],
     achievements: ['Competed in the last two CrossFit Opens', 'Competed in CrossFit Community Cup Pro Division 2025', 'Skidmore College WOD Club Founder', 'Face-off specialist - Skidmore Men\'s Lacrosse', 'Hole-in-one golfer']
   },
   {
-    name: 'Dave Mcgrath',
+    name: 'Dave McGrath',
     slug: 'dave-mcgrath',
     role: 'Coach',
-    image: '/imgs/dave.png',
+    image: '/imgs/dave.jpg',
     bio: "Background\n\nI began my CrossFit journey in mid-2021 after joining a group of friends who had been training at Southie for a few years and couldn't stop raving about their experiences. With a background in general fitness and running but no prior CrossFit experience, I dove in. After several years of consistent attendance, extra dedication, and invaluable coaching tips, I'm excited to see my progress and, surprisingly, to find myself coaching others.\n\nCrossFit has been an incredible experience for me. I thrive on the high-intensity workouts and love not having to plan my sessions. Whenever I travel, I make it a point to explore gyms across the country and beyond, from Portugal to Israel to Mexico.\n\nClasses I currently coach?\n\nWednesday 5am and 6am\n\nYears as a Crossfitter?\n\n3 years\n\nYour favorite part of being a CrossFit coach?\n\nHelping people improve their fitness and find the push to get better or work harder.\n\nFavorite WOD and Movement?\n\nI like longer workouts given my endurance background. One of my favorites is the Dry Tri.\n\nThere's nothing cooler than handstand walking. I never thought I'd be able to when I first started but after chipping away it a few times a week for months, I finally acquired the skill.\n\nAthletic background?\n\nI played a lot of Squash in high school and college. Towards the end of my college career I started long distance running. I'm also an avid golfer.\n\nAdvice for Newbies and Veterans:\n\nDon't be afraid to ask others for help. Any time I've ever asked another athlete for a tip they've always shared their time and knowledge. You never know what might click and make the difference.\n\nWhat I enjoy about the CFS Community:\n\nEveryone is so friendly and supportive. It really is a community in the truest sense.",
     certifications: [],
     achievements: ['Wednesday 5am & 6am coach', '3 years of CrossFit experience', 'Handstand walking']
@@ -199,7 +199,7 @@ export const coaches = [
     name: 'Meg Todd',
     slug: 'meg-todd',
     role: 'Coach',
-    image: '/imgs/meg-todd.png',
+    image: '/imgs/meg-todd.jpg',
     bio: 'Bio coming soon...',
     certifications: [],
     achievements: []
@@ -208,7 +208,7 @@ export const coaches = [
     name: 'Ryan Clark',
     slug: 'ryan-clark',
     role: 'Coach',
-    image: '/imgs/ryan.png',
+    image: '/imgs/ryan.jpg',
     bio: 'Classes I currently coach?\n\nRight now just Friday mornings (5am and 6am) but would love to pick up more classes in the future to get to know all the afternoon/later morning members!\n\nYears as a Crossfitter?\n\nAbout 4.5 years! Came from a college swimming background from Boston University.\n\nYour favorite part of being a CrossFit coach?\n\nI love supporting other people especially those with fitness goals and aspirations. I really enjoy seeing people succeed and being able to guide and coach people through CrossFit warms my heart and makes me so incredibly happy.\n\nFavorite WODs?\n\nProbably "Jackie" or "Cindy"! Jackie because it\'s a fast gritty workout with rowing and barbell only thrusters (who can hate on a 45 or 35# thruster?) and Cindy because it\'s a very good workout that I use to test how well my bodyweight and gymnastics strength has progressed throughout time!\n\nFavorite Movements?\n\nMy favorite movement would either have to be a power clean or any movement with a singular dumbbell.\n\nAthletic background?\n\nI grew up in elementary and middle school playing all your typical "ball" sports, but then really honed in on swimming during high school and was accepted to swim division 1 out here at BU! Loved my time there (even though it was incredibly challenging physically and mentally) and would do it all over again if I had the chance.\n\nAdvice for Newbies:\n\nHave fun with it. It can be easy to get caught up in the competitiveness and grit of the workouts (myself heavily included) but at the end of the day we\'re all there to just become better versions of ourselves. If it\'s not fun to you, why do it? It\'s easy to compare yourself to others but it\'s more important to realize that everyone is on a different path that is uniquely different from yourself, and that\'s ok!\n\nAdvice for Veterans:\n\nAlways try to learn something new or take away something positive from that day. We\'re all constantly becoming better versions of ourselves and being able to learn something new and remain positive day in and out will keep you coming back for more!\n\nFun Fact:\n\nMy normal full-time job is being an EMT! My goal is to become a physician assistant but right now I\'m just racking up experience to add to my resume. I\'m starting paramedic school in May!\n\nWhat I enjoy about the CFS Community:\n\nI love how supportive everyone is towards other members and friends. It makes me so happy seeing new members (and long lasting members) make friends, hit PRs, and just prove to themselves that they are able to do hard things! Everyone here wants to see you succeed and be happy and nothing gets me happier than being in that kind of environment. You can always learn something new here, whether you\'re new or have been here awhile (including me too!) and CFS is a great environment to really challenge you body physically and mentally!',
     certifications: ['CrossFit Level 1 (CF-L1)'],
     achievements: ['D1 Swimming - Boston University', 'EMT', 'Starting Paramedic School in May', 'Friday morning coach (5am & 6am)']

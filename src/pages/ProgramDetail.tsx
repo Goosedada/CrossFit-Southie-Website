@@ -75,12 +75,12 @@ export const ProgramDetail = () => {
           {program.parent === 'strive' && (
             <p className="text-lg font-bold mb-8 max-w-2xl mx-auto text-white">
               {program.name} classes are included in the STRIVE ONLY membership and the CROSSFIT + STRIVE membership.{' '}
-              <Link to="/pricing" className="underline" style={{ color: '#dc2626' }}>See pricing</Link>
+              <Link to="/pricing/" className="underline" style={{ color: '#dc2626' }}>See pricing</Link>
             </p>
           )}
           {program.slug === 'crossfit' && (
             <p className="text-lg mb-8 text-white">
-              <Link to="/10-components-physical-fitness" className="underline" style={{ color: '#dc2626' }}>Read about the 10 components of physical fitness</Link>
+              <Link to="/10-components-physical-fitness/" className="underline" style={{ color: '#dc2626' }}>Read about the 10 components of physical fitness</Link>
             </p>
           )}
           {program.actions ? (
@@ -169,7 +169,7 @@ export const ProgramDetail = () => {
               ))}
             </div>
             <p className="text-center mt-8">
-              <Link to="/pricing" className="font-bold uppercase tracking-widest text-sm hover:underline" style={{ color: '#dc2626', fontFamily: "'Space Grotesk', sans-serif" }}>
+              <Link to="/pricing/" className="font-bold uppercase tracking-widest text-sm hover:underline" style={{ color: '#dc2626', fontFamily: "'Space Grotesk', sans-serif" }}>
                 See membership pricing →
               </Link>
             </p>
@@ -183,7 +183,7 @@ export const ProgramDetail = () => {
             Our team is here to help you find the perfect program for your goals.
           </p>
           <Link
-            to="/contact"
+            to="/contact/"
             className="inline-block px-8 py-4 font-bold tracking-wide transition-colors text-white"
             style={{ backgroundColor: '#232a3a' }}
           >

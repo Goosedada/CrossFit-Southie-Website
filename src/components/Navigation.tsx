@@ -95,28 +95,28 @@ export const Navigation = () => {
             {infoOpen && (
               <div className="absolute top-full left-0 mt-2 w-48 py-2 rounded shadow-lg" style={{ backgroundColor: '#191f2f' }}>
                 <Link
-                  to="/what-to-expect"
+                  to="/what-to-expect/"
                   className="block px-4 py-2 text-white hover:bg-gray-800 text-sm font-bold uppercase"
                   onClick={() => setInfoOpen(false)}
                 >
                   What to Expect
                 </Link>
                 <Link
-                  to="/team"
+                  to="/team/"
                   className="block px-4 py-2 text-white hover:bg-gray-800 text-sm font-bold uppercase"
                   onClick={() => setInfoOpen(false)}
                 >
                   Our Team
                 </Link>
                 <Link
-                  to="/pricing"
+                  to="/pricing/"
                   className="block px-4 py-2 text-white hover:bg-gray-800 text-sm font-bold uppercase"
                   onClick={() => setInfoOpen(false)}
                 >
                   Pricing
                 </Link>
                 <Link
-                  to="/contact"
+                  to="/contact/"
                   className="block px-4 py-2 text-white hover:bg-gray-800 text-sm font-bold uppercase"
                   onClick={() => setInfoOpen(false)}
                 >
@@ -202,10 +202,10 @@ export const Navigation = () => {
             </button>
             {infoOpen && (
               <div className="pl-4 space-y-2 border-l border-gray-700">
-                <Link to="/what-to-expect" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">What to Expect</Link>
-                <Link to="/team" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">Our Team</Link>
-                <Link to="/pricing" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">Pricing</Link>
-                <Link to="/contact" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">Contact Us</Link>
+                <Link to="/what-to-expect/" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">What to Expect</Link>
+                <Link to="/team/" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">Our Team</Link>
+                <Link to="/pricing/" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">Pricing</Link>
+                <Link to="/contact/" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">Contact Us</Link>
                 <a href="https://www.waiverfile.com/b/CrossFitSouthie/Waiver.aspx?formid=7b41bbe4-6aca-414e-95ad-5d1ca863c31c" target="_blank" rel="noopener noreferrer" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">Waiver</a>
                 <a href="https://crossfitsouthie.sites.zenplanner.com/retail.cfm?Category=TShirt" target="_blank" rel="noopener noreferrer" className="block text-white hover:text-gray-300 transition-colors text-sm font-bold uppercase">Shop Apparel</a>
               </div>

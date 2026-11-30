@@ -127,3 +127,31 @@ export const notFoundMeta = (path = '/404'): PageMeta => ({
   description: `Sorry, we couldn't find that page. Head back to the ${SITE_NAME} home page.`,
   noindex: true,
 })
+
+// Person + breadcrumb structured data for a coach page.
+export const coachSchema = (coach: { name: string; slug: string; role: string; bio: string; image?: string; certifications?: string[] }) => {
+  const url = absoluteUrl(`/coaches/${coach.slug}`)
+  const gym = { '@id': `${SITE_URL}/#gym` }
+  const person = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    '@id': `${url}#person`,
+    name: coach.name,
+    jobTitle: coach.role,
+    description: truncate(coach.bio, 300),
+    url,
+    image: coach.image ? encodeURI(`${SITE_URL}${coach.image}`) : undefined,
+    worksFor: gym,
+    knowsAbout: coach.certifications?.length ? coach.certifications : undefined,
+  }
+  const breadcrumb = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Our Team', item: absoluteUrl('/team') },
+      { '@type': 'ListItem', position: 3, name: coach.name, item: url },
+    ],
+  }
+  return { person, breadcrumb }
+}

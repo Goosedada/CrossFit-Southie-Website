@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { archivePosts } from '@/data/archivePosts'
 import { ArrowLeft } from 'lucide-react'
 import { Footer } from '@/components/Footer'
 
@@ -194,6 +195,23 @@ export const WhatToExpectPage = () => {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Older articles */}
+      <section className="py-12 px-6 md:px-8" style={{ backgroundColor: '#0c1322' }}>
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>More From CrossFit Southie</h2>
+          <ul className="space-y-2">
+            {[
+              { to: '/10-components-physical-fitness/', title: '10 Components of Physical Fitness' },
+              ...archivePosts.map((post) => ({ to: `/${post.slug}/`, title: post.title })),
+            ].map((item) => (
+              <li key={item.to}>
+                <Link to={item.to} className="underline" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>{item.title}</Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

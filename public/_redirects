@@ -6,6 +6,11 @@
 /programs/ssc/ /programs/strive/ssc/ 301
 /programs/strive/strive-x-hiit /programs/strive/hiit/ 301
 /programs/strive/strive-x-hiit/ /programs/strive/hiit/ 301
+# Corrected coach name spellings
+/coaches/shannon-scafuri /coaches/shanna-scafuri/ 301
+/coaches/shannon-scafuri/ /coaches/shanna-scafuri/ 301
+/coaches/tom-kuchenruether /coaches/tom-kuchenreuther/ 301
+/coaches/tom-kuchenruether/ /coaches/tom-kuchenreuther/ 301
 # Old addresses that still appear in Google search results
 /programs/open-gym /pricing/ 301
 /programs/open-gym/ /pricing/ 301

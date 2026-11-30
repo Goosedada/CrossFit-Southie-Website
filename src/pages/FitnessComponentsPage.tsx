@@ -31,7 +31,7 @@ export const FitnessComponentsPage = () => {
     <div className="font-sans pt-20">
       <article className="py-8 px-6 md:px-8" style={{ backgroundColor: '#0c1322' }}>
         <div className="max-w-3xl mx-auto">
-          <Link to="/programs/crossfit" className="inline-flex items-center mb-4 transition-colors" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>
+          <Link to="/programs/crossfit/" className="inline-flex items-center mb-4 transition-colors" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>
             <ArrowLeft className="w-4 h-4 mr-2" />
             CrossFit classes
           </Link>
@@ -56,7 +56,7 @@ export const FitnessComponentsPage = () => {
             <a href="https://crossfitsouthie.sites.zenplanner.com/freeTrial.cfm" className="px-8 py-4 font-bold tracking-wide text-center text-white" style={{ backgroundColor: '#dc2626' }}>
               TRY A FREE CLASS
             </a>
-            <Link to="/what-to-expect" className="px-8 py-4 border-2 font-bold tracking-wide text-center text-white" style={{ borderColor: 'white' }}>
+            <Link to="/what-to-expect/" className="px-8 py-4 border-2 font-bold tracking-wide text-center text-white" style={{ borderColor: 'white' }}>
               WHAT TO EXPECT
             </Link>
           </div>

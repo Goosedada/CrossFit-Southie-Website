@@ -4,7 +4,7 @@ import { ChevronRight, ArrowLeft } from 'lucide-react'
 import { coaches } from '@/data/coaches'
 import { Footer } from '@/components/Footer'
 import { usePageMeta } from '@/hooks/usePageMeta'
-import { absoluteUrl, coachMeta, notFoundMeta, SITE_URL } from '@/seo/meta'
+import { coachMeta, coachSchema, notFoundMeta } from '@/seo/meta'
 
 export const CoachDetail = () => {
   const { slug } = useParams()
@@ -19,98 +19,22 @@ export const CoachDetail = () => {
   // Title, description, canonical and social tags
   usePageMeta(coach ? coachMeta(coach) : notFoundMeta(`/coaches/${slug}`))
 
-  // Person + breadcrumb structured data for each coach
+  // Person + breadcrumb structured data for each coach. The build step writes the same
+  // tags into each coach page; this keeps them right when moving between pages.
   useEffect(() => {
+    const remove = () => document.querySelectorAll('script[data-coach-schema], script[data-breadcrumb-schema]').forEach((el) => el.remove())
+    remove()
     if (coach) {
-      // Update or create Person Schema
-      let existingSchema = document.querySelector('script[data-coach-schema]')
-      if (existingSchema) {
-        existingSchema.remove()
+      const { person, breadcrumb } = coachSchema(coach)
+      for (const [attr, data] of [['data-coach-schema', person], ['data-breadcrumb-schema', breadcrumb]] as const) {
+        const script = document.createElement('script')
+        script.type = 'application/ld+json'
+        script.setAttribute(attr, 'true')
+        script.textContent = JSON.stringify(data)
+        document.head.appendChild(script)
       }
-
-      const personSchema: Record<string, unknown> = {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "@id": `${absoluteUrl(`/coaches/${coach.slug}`)}#person`,
-        "name": coach.name,
-        "jobTitle": coach.role,
-        "description": coach.bio.substring(0, 300),
-        "url": absoluteUrl(`/coaches/${coach.slug}`),
-        "image": coach.image ? `https://crossfitsouthie.com${coach.image}` : undefined,
-        "memberOf": {
-          "@type": "Organization",
-          "@id": `${SITE_URL}/#gym`,
-          "name": "CrossFit Southie",
-          "url": "https://crossfitsouthie.com",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "383 Dorchester Ave Front",
-            "addressLocality": "Boston",
-            "addressRegion": "MA",
-            "postalCode": "02127",
-            "addressCountry": "US"
-          }
-        },
-        "worksFor": {
-          "@id": `${SITE_URL}/#gym`
-        }
-      }
-
-      if (coach.certifications && coach.certifications.length > 0) {
-        personSchema["knowsAbout"] = coach.certifications
-      }
-
-      const schemaScript = document.createElement('script')
-      schemaScript.type = 'application/ld+json'
-      schemaScript.setAttribute('data-coach-schema', 'true')
-      schemaScript.textContent = JSON.stringify(personSchema)
-      document.head.appendChild(schemaScript)
-
-      // Add BreadcrumbList Schema
-      const breadcrumbSchema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": `${SITE_URL}/`
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Our Team",
-            "item": absoluteUrl('/team')
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": coach.name,
-            "item": absoluteUrl(`/coaches/${coach.slug}`)
-          }
-        ]
-      }
-
-      let existingBreadcrumb = document.querySelector('script[data-breadcrumb-schema]')
-      if (existingBreadcrumb) {
-        existingBreadcrumb.remove()
-      }
-
-      const breadcrumbScript = document.createElement('script')
-      breadcrumbScript.type = 'application/ld+json'
-      breadcrumbScript.setAttribute('data-breadcrumb-schema', 'true')
-      breadcrumbScript.textContent = JSON.stringify(breadcrumbSchema)
-      document.head.appendChild(breadcrumbScript)
     }
-
-    return () => {
-      // Cleanup: remove coach-specific tags when component unmounts
-      const coachSchema = document.querySelector('script[data-coach-schema]')
-      if (coachSchema) coachSchema.remove()
-      const breadcrumbSchema = document.querySelector('script[data-breadcrumb-schema]')
-      if (breadcrumbSchema) breadcrumbSchema.remove()
-    }
+    return remove
   }, [coach])
 
   if (!coach) {
@@ -256,7 +180,7 @@ export const CoachDetail = () => {
             Get to know our other coaches who are dedicated to helping you achieve your fitness goals.
           </p>
           <Link
-            to="/team"
+            to="/team/"
             className="inline-block px-8 py-4 font-bold tracking-wide transition-colors text-white"
             style={{ backgroundColor: '#dc2626' }}
           >

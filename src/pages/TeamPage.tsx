@@ -17,7 +17,7 @@ export const TeamPage = () => {
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8">
             {visibleCoaches.map((coach) => (
-              <Link key={coach.name} to={`/coaches/${coach.slug}`} className="group block text-left">
+              <Link key={coach.name} to={`/coaches/${coach.slug}/`} className="group block text-left">
                 <div className="w-full aspect-square mx-auto mb-3 sm:mb-4 overflow-hidden rounded-lg" style={{ backgroundColor: '#232a3a' }}>
                   {coach.image ? (
                     <img src={coach.image} alt={coach.name} className="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" />

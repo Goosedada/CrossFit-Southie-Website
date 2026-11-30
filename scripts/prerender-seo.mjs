@@ -30,7 +30,7 @@ async function loadTs(rel) {
   }).outputText
   return import('data:text/javascript;base64,' + Buffer.from(js).toString('base64'))
 }
-const { SITE_URL, STATIC_PAGES, absoluteUrl, coachMeta, programMeta, notFoundMeta } = await loadTs('src/seo/meta.ts')
+const { SITE_URL, STATIC_PAGES, absoluteUrl, coachMeta, coachSchema, programMeta, notFoundMeta } = await loadTs('src/seo/meta.ts')
 const { coaches } = await loadTs('src/data/coaches.ts')
 const { programs } = await loadTs('src/data/programs.ts')
 
@@ -82,6 +82,7 @@ function renderPage(meta, { home = false } = {}) {
   // Structured data that only describes the home page (e.g. the intro video) is dropped elsewhere.
   if (!home) {
     html = html.replace(/\s*<script type="application\/ld\+json" data-home-only>[\s\S]*?<\/script>/g, '')
+    html = html.replace(/\s*<link rel="preload"[^>]*data-home-only[^>]*>/g, '')
   }
   // Put the page's rendered content inside the app's root element.
   const body = render(meta.path)
@@ -98,12 +99,18 @@ function write(file, contents) {
 const pages = [
   { meta: STATIC_PAGES['/'], home: true },
   ...Object.values(STATIC_PAGES).filter((m) => m.path !== '/').map((meta) => ({ meta })),
-  ...coaches.map((c) => ({ meta: coachMeta(c) })),
+  ...coaches.map((c) => ({ meta: coachMeta(c), schema: coachSchema(c) })),
   ...programs.map((p) => ({ meta: programMeta(p) })),
 ]
 
-for (const { meta, home } of pages) {
-  const html = renderPage(meta, { home })
+const jsonLd = (attr, data) => `  <script type="application/ld+json" ${attr}="true">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>\n`
+
+for (const { meta, home, schema } of pages) {
+  let html = renderPage(meta, { home })
+  if (schema) {
+    const tags = jsonLd('data-coach-schema', schema.person) + jsonLd('data-breadcrumb-schema', schema.breadcrumb)
+    html = replaceOrFail(html, /<\/head>/, () => `${tags}</head>`, '</head>')
+  }
   const file = home ? path.join(dist, 'index.html') : path.join(dist, meta.path.replace(/^\//, ''), 'index.html')
   write(file, html)
 }

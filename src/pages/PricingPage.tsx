@@ -366,7 +366,7 @@ export const PricingPage = () => {
             NUTRITION COACHING
           </h3>
           <p className="text-center mb-6 max-w-3xl mx-auto font-medium" style={{ color: 'rgba(220, 226, 247, 0.85)' }}>
-            With Coach Bobby Kasmire, B.S. in Nutrition Sciences. <Link to="/programs/nutrition-coaching" className="underline">Learn more</Link>
+            With Coach Bobby Kasmire, B.S. in Nutrition Sciences. <Link to="/programs/nutrition-coaching/" className="underline">Learn more</Link>
           </p>
           <div className="grid md:grid-cols-2 lg:w-2/3 lg:mx-auto gap-6">
             {nutritionPlans.map((plan) => (
@@ -403,7 +403,7 @@ export const PricingPage = () => {
             Our team is here to help you find the perfect membership for your goals.
           </p>
           <Link
-            to="/contact"
+            to="/contact/"
             className="inline-block px-8 py-4 font-bold tracking-wide transition-colors text-white"
             style={{ backgroundColor: '#232a3a' }}
           >

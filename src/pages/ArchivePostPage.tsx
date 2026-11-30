@@ -59,7 +59,7 @@ export const ArchivePostPage = ({ post }: { post: ArchivePost }) => {
             <a href="https://crossfitsouthie.sites.zenplanner.com/freeTrial.cfm" className="px-8 py-4 font-bold tracking-wide text-center text-white" style={{ backgroundColor: '#dc2626' }}>
               TRY A FREE CLASS
             </a>
-            <Link to="/programs/crossfit" className="px-8 py-4 border-2 font-bold tracking-wide text-center text-white" style={{ borderColor: 'white' }}>
+            <Link to="/programs/crossfit/" className="px-8 py-4 border-2 font-bold tracking-wide text-center text-white" style={{ borderColor: 'white' }}>
               CROSSFIT CLASSES
             </Link>
           </div>

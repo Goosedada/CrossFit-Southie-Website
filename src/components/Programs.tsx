@@ -59,7 +59,7 @@ export const Programs = () => (
         <ProgramCard slug="fundamentals" />
       </div>
 
-      <GroupHeading title="STRIVE" to="/programs/strive" />
+      <GroupHeading title="STRIVE" to="/programs/strive/" />
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
         <ProgramCard slug="hiit" />
         <ProgramCard slug="ssc" />

@@ -27,7 +27,7 @@ export const Community = () => (
         </div>
         <div className="aspect-square overflow-hidden group sm:col-span-2 md:col-span-1">
           <img loading="lazy" decoding="async"
-            src="/imgs/community3.png"
+            src="/imgs/community3.jpg"
             alt="Training together"
             className="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500"
           />
