@@ -222,6 +222,7 @@ export const programs: Program[] = [
         'Have a goal like losing weight, building muscle or preparing for a competition',
         'Are returning from an injury and want a careful plan',
       ] },
+      { heading: 'Where you train', text: 'Sessions are at our South Boston gym, a 10,000 sq ft facility with showers, changing rooms and equipment including barbells, kettlebells and rowers.' },
       { heading: 'Pricing', text: 'Personal training is $99 per session.', link: { label: 'See all pricing', href: '/pricing/' } },
       { heading: 'How to get started', text: 'Sign up online, or email info@crossfitsouthie.com with your goals and the times that work for you, and we will match you with a coach.', link: { label: 'Sign up now', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' } },
       { heading: 'Related one-on-one services', text: 'We also offer nutrition coaching with Coach Bobby Kasmire, and physical therapy with Carly Stote, DPT, whose practice is inside our gym.', link: { label: 'Physical therapy', href: '/programs/physical-therapy/' } },
@@ -230,6 +231,9 @@ export const programs: Program[] = [
     faqs: [
       { q: 'How do I book a session?', a: 'Sign up online or email info@crossfitsouthie.com to get set up.' },
       { q: 'How much does personal training cost?', a: '$99 per session.' },
+      { q: 'Do I need experience to work with a personal trainer?', a: 'No. Personal training is a great fit if you are new to training and want individual attention.' },
+      { q: 'Can a trainer help with one skill or lift?', a: 'Yes. Sessions can focus on a specific skill or lift, or on a goal like building muscle or preparing for a competition.' },
+      { q: 'Where is personal training held?', a: 'At our gym at 383 Dorchester Ave Front in South Boston, with two large shared parking lots.' },
     ],
     image: '/imgs/personaltraining.jpg'
   },
@@ -246,7 +250,7 @@ export const programs: Program[] = [
       { label: 'EMAIL US', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' },
       { label: 'MEET BOBBY', href: '/coaches/bobby-kasmire/' }
     ],
-    seoDescription: 'Nutrition coaching in South Boston with Coach Bobby Kasmire, B.S. in Nutrition Sciences. $99 consult or $225 per month 1:1 coaching.',
+    seoDescription: 'Nutrition coaching at our South Boston gym with Bobby Kasmire, B.S. in Nutrition Sciences. $99 consult or $225 a month 1:1 coaching.',
     sections: [
       { heading: 'One-time consult: $99', text: 'A good place to start if you want a clear plan:', list: [
         '45 to 60 minutes by video, phone or in person',
@@ -261,11 +265,16 @@ export const programs: Program[] = [
         'Help with grocery lists, meal ideas, restaurants and travel',
         'A month 3 plan you can follow on your own',
       ], link: { label: 'Email us to start coaching', href: 'mailto:info@crossfitsouthie.com?subject=Nutrition%20Coaching' } },
+      { heading: 'Your nutrition coach', text: 'Coach Bobby Kasmire holds a Bachelor of Science in Nutrition Sciences and also coaches CrossFit at our gym.', link: { label: 'Meet Bobby', href: '/coaches/bobby-kasmire/' } },
+      { heading: 'Nutrition coaching at a South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. You can pair nutrition coaching with our fitness classes or personal training.', link: { label: 'See fitness classes', href: '/fitness-classes/' } },
       { heading: 'What to know first', text: 'This is general nutrition coaching. If you have a medical condition managed by diet, are pregnant, or have signs of disordered eating, we will refer you to your doctor or a registered dietitian.' },
     ],
     faqs: [
       { q: 'How much is nutrition coaching?', a: 'A one-time consult is $99. 1:1 coaching is $225 per month with a 3-month minimum.' },
       { q: 'Can I do it remotely?', a: 'The one-time consult can be done by video, phone or in person.' },
+      { q: 'Where is nutrition coaching in South Boston?', a: 'In-person consults are at CrossFit Southie, 383 Dorchester Ave Front.' },
+      { q: 'What do I do before a consult?', a: 'Send a 3-day food log beforehand. You will get a written starting plan with 3 to 5 specific changes.' },
+      { q: 'Will you help with everyday eating?', a: 'Yes. 1:1 coaching includes help with grocery lists, meal ideas, restaurants and travel.' },
     ]
   },
   {

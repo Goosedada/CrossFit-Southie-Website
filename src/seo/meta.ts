@@ -81,6 +81,12 @@ export const STATIC_PAGES: Record<string, PageMeta> = {
     description:
       'Workouts you can do on the road with little or no equipment: runs, squats, push-ups, burpees and Tabata intervals from CrossFit Southie.',
   },
+  '/fitness-classes': {
+    path: '/fitness-classes',
+    title: 'Fitness Classes in South Boston | CrossFit Southie',
+    description:
+      'Group fitness classes in South Boston: CrossFit, HIIT, strength and conditioning and HYROX. See class times and prices. First class free.',
+  },
   '/what-to-expect': {
     path: '/what-to-expect',
     title: 'What to Expect at Your First Class | CrossFit Southie',

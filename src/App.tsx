@@ -12,6 +12,7 @@ import { ProgramDetail } from '@/pages/ProgramDetail'
 import { WhatToExpectPage } from '@/pages/WhatToExpectPage'
 import { ContactPage } from '@/pages/ContactPage'
 import { FitnessComponentsPage } from '@/pages/FitnessComponentsPage'
+import { FitnessClassesPage } from '@/pages/FitnessClassesPage'
 import { NotFoundPage } from '@/pages/NotFoundPage'
 import { ArchivePostPage } from '@/pages/ArchivePostPage'
 import { archivePosts } from '@/data/archivePosts'
@@ -30,6 +31,7 @@ function App() {
         <Route path="/programs/:slug" element={<ProgramDetail />} />
         <Route path="/programs/:parent/:slug" element={<ProgramDetail />} />
         <Route path="/pricing" element={<PricingPage />} />
+        <Route path="/fitness-classes" element={<FitnessClassesPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/10-components-physical-fitness" element={<FitnessComponentsPage />} />
         {archivePosts.map((post) => (
