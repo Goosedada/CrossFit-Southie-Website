@@ -41,6 +41,15 @@ export const FitnessComponentsPage = () => {
           <p className="text-lg mb-8" style={body}>
             Fitness is not defined simply by strength and conditioning. There are eight other components that make up physical fitness. CrossFit describes these as ten general physical skills, and you are only as fit as your competency in each of them.
           </p>
+          <img
+            src="/imgs/gbp/crossfit-southie-handstand-walk.jpg"
+            alt="Athlete doing a handstand walk at CrossFit Southie"
+            width={1080}
+            height={1080}
+            decoding="async"
+            className="w-full aspect-[4/3] object-cover rounded-lg mb-8"
+            style={{ objectPosition: '50% 60%' }}
+          />
           <ol className="space-y-5 mb-8">
             {SKILLS.map(([name, text], i) => (
               <li key={name}>

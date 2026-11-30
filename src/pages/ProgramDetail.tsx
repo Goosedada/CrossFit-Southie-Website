@@ -78,11 +78,6 @@ export const ProgramDetail = () => {
               <Link to="/pricing/" className="underline" style={{ color: '#dc2626' }}>See pricing</Link>
             </p>
           )}
-          {program.slug === 'crossfit' && (
-            <p className="text-lg mb-8 text-white">
-              <Link to="/10-components-physical-fitness/" className="underline" style={{ color: '#dc2626' }}>Read about the 10 components of physical fitness</Link>
-            </p>
-          )}
           {program.actions ? (
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               {program.actions.map((action, n) => {
@@ -122,6 +117,13 @@ export const ProgramDetail = () => {
               <div key={section.heading} className="mb-10">
                 <h2 className="text-2xl font-bold mb-3 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>{section.heading}</h2>
                 <p className="text-lg leading-relaxed" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>{section.text}</p>
+                {section.list && (
+                  <ul className="list-disc pl-6 mt-3 space-y-2 text-lg leading-relaxed" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
+                    {section.list.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                )}
                 {section.link && (
                   section.link.href.startsWith('/') ? (
                     <Link to={section.link.href} className="inline-block mt-2 font-bold underline" style={{ color: '#dc2626' }}>{section.link.label}</Link>
