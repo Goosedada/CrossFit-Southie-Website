@@ -222,6 +222,7 @@ export const programs: Program[] = [
         'Have a goal like losing weight, building muscle or preparing for a competition',
         'Are returning from an injury and want a careful plan',
       ] },
+      { heading: 'Your personal trainers', text: 'All of our head coaches take personal training clients:', list: ['Chris Gosler', 'Bobby Kasmire', 'LeLe Xavier', 'Chris Berretta', 'Sebastian Buhaley'], link: { label: 'Read their bios', href: '/team/' } },
       { heading: 'Where you train', text: 'Sessions are at our South Boston gym, a 10,000 sq ft facility with showers, changing rooms and equipment including barbells, kettlebells and rowers.' },
       { heading: 'Pricing', text: 'Personal training is $99 per session.', link: { label: 'See all pricing', href: '/pricing/' } },
       { heading: 'How to get started', text: 'Sign up online, or email info@crossfitsouthie.com with your goals and the times that work for you, and we will match you with a coach.', link: { label: 'Sign up now', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' } },
@@ -231,6 +232,7 @@ export const programs: Program[] = [
     faqs: [
       { q: 'How do I book a session?', a: 'Sign up online or email info@crossfitsouthie.com to get set up.' },
       { q: 'How much does personal training cost?', a: '$99 per session.' },
+      { q: 'Who are the personal trainers?', a: 'Our head coaches: Chris Gosler, Bobby Kasmire, LeLe Xavier, Chris Berretta and Sebastian Buhaley.' },
       { q: 'Do I need experience to work with a personal trainer?', a: 'No. Personal training is a great fit if you are new to training and want individual attention.' },
       { q: 'Can a trainer help with one skill or lift?', a: 'Yes. Sessions can focus on a specific skill or lift, or on a goal like building muscle or preparing for a competition.' },
       { q: 'Where is personal training held?', a: 'At our gym at 383 Dorchester Ave Front in South Boston, with two large shared parking lots.' },
