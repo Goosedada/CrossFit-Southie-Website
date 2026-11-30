@@ -21,6 +21,10 @@ export const Location = () => (
               Red Line, halfway between Broadway and Andrew stations, about a half mile from each
             </p>
             <p className="text-lg">
+              <strong className="text-white">By car:</strong><br />
+              I-93 Exit 15A northbound or Exit 15 southbound
+            </p>
+            <p className="text-lg">
               <strong className="text-white">Facility:</strong><br />
               10,000 square feet with 24-hour access available
             </p>

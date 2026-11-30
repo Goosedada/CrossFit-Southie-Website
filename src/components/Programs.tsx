@@ -53,17 +53,17 @@ export const Programs = () => (
         </div>
       </div>
 
-      <GroupHeading title="CrossFit" />
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
-        <ProgramCard slug="crossfit" badge="Flagship" />
-        <ProgramCard slug="fundamentals" />
-      </div>
-
       <GroupHeading title="STRIVE" to="/programs/strive/" />
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
         <ProgramCard slug="hiit" />
         <ProgramCard slug="ssc" />
         <ProgramCard slug="hyrox" />
+      </div>
+
+      <GroupHeading title="CrossFit" />
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
+        <ProgramCard slug="crossfit" badge="Flagship" />
+        <ProgramCard slug="fundamentals" />
       </div>
 
       <GroupHeading title="1-on-1" />

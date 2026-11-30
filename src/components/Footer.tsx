@@ -50,7 +50,7 @@ export const Footer = () => (
         <div className="flex flex-col items-center sm:items-start gap-2">
           <img src="/imgs/logo.png" alt="CrossFit Southie" className="h-6 w-auto" style={{ opacity: 0.85 }} />
           <span className="text-xs tracking-wider" style={{ color: 'rgba(220, 226, 247, 0.5)' }}>South Boston's home for CrossFit, HYROX and strength training. Real coaching, real community.</span>
-          <span className="text-xs tracking-wider" style={{ color: 'rgba(220, 226, 247, 0.5)' }}>© {new Date().getFullYear()} - All rights reserved. Part of STRIVE Boston.</span>
+          <span className="text-xs tracking-wider" style={{ color: 'rgba(220, 226, 247, 0.5)' }}>© {new Date().getFullYear()} - All rights reserved. Home of STRIVE Boston, a STRIVE Fitness & Performance location.</span>
         </div>
         <a
           href="https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm"
