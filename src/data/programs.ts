@@ -196,7 +196,11 @@ export const programs: Program[] = [
     name: 'PERSONAL TRAINING',
     slug: 'personal-training',
     shortDescription: 'Individualized programming and 1-on-1 attention for specific goals and accelerated results.',
-    fullDescription: 'Your goals. Your plan. Your coach.\nPersonal training gives you one-on-one coaching and a program built around you, whether you want to lose weight, build muscle, prepare for a competition or come back from an injury.',
+    fullDescription: 'Your goals. Your plan. Your coach.\nWork one-on-one with a coach on a plan made just for you.',
+    actions: [
+      { label: 'SIGN UP NOW', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' },
+      { label: 'EMAIL US', href: 'mailto:info@crossfitsouthie.com?subject=Personal%20Training' }
+    ],
     seoDescription: 'One-on-one personal training at our South Boston gym. Custom programming and nutrition guidance, $99 per session.',
     sections: [
       { heading: "What's included", text: 'Every session is built around you:', list: [
@@ -212,12 +216,12 @@ export const programs: Program[] = [
         'Are returning from an injury and want a careful plan',
       ] },
       { heading: 'Pricing', text: 'Personal training is $99 per session.', link: { label: 'See all pricing', href: '/pricing/' } },
-      { heading: 'How to get started', text: 'Email info@crossfitsouthie.com with your goals and the times that work for you, and we will match you with a coach.', link: { label: 'Email us', href: 'mailto:info@crossfitsouthie.com?subject=Personal%20Training' } },
+      { heading: 'How to get started', text: 'Sign up online, or email info@crossfitsouthie.com with your goals and the times that work for you, and we will match you with a coach.', link: { label: 'Sign up now', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' } },
       { heading: 'Related one-on-one services', text: 'We also offer nutrition coaching with Coach Bobby Kasmire, and physical therapy with Carly Stote, DPT, whose practice is inside our gym.', link: { label: 'Physical therapy', href: '/programs/physical-therapy/' } },
       { heading: 'Visit our South Boston gym', text: 'We are at 383 Dorchester Ave Front in South Boston, with two large shared parking lots. Staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm and Sunday 9am to 12pm.', link: { label: 'Get directions', href: '/contact/' } },
     ],
     faqs: [
-      { q: 'How do I book a session?', a: 'Email info@crossfitsouthie.com to get set up.' },
+      { q: 'How do I book a session?', a: 'Sign up online or email info@crossfitsouthie.com to get set up.' },
       { q: 'How much does personal training cost?', a: '$99 per session.' },
     ],
     image: '/imgs/personaltraining.jpg'
