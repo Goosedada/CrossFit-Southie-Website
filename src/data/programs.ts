@@ -12,6 +12,10 @@ export type Program = {
   imagePosition?: string
   // Show the photo only on the home page card, not at the top of the program page
   hideHeroImage?: boolean
+  // Extra Tailwind classes to adjust the photo crop on larger screens
+  heroBoxClass?: string
+  heroImageClass?: string
+  cardImageClass?: string
   isFlagship?: boolean
   // Replaces the free class and join buttons
   actions?: ProgramAction[]
@@ -190,7 +194,10 @@ export const programs: Program[] = [
       { q: 'Can I try a class first?', a: 'Yes. Your first class is a free intro session.' },
     ],
     image: '/imgs/crossfit-front-squats.jpg',
-    imagePosition: '50% 72%'
+    imagePosition: '50% 72%',
+    heroBoxClass: 'md:aspect-[4/3]',
+    heroImageClass: 'md:!object-[50%_70%]',
+    cardImageClass: 'md:!object-[50%_38%]'
   },
   {
     name: 'PERSONAL TRAINING',

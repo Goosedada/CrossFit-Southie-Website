@@ -49,11 +49,11 @@ export const ProgramDetail = () => {
             {parentProgram ? `Back to ${parentProgram.name}` : 'Back to Home'}
           </Link>
           {!program.hideHeroImage && (
-            <div className="aspect-video overflow-hidden rounded-lg mb-8 max-w-3xl mx-auto">
+            <div className={`aspect-video overflow-hidden rounded-lg mb-8 max-w-3xl mx-auto ${program.heroBoxClass ?? ''}`}>
               <img
                 src={program.image}
                 alt={program.name}
-                className="w-full h-full object-cover"
+                className={`w-full h-full object-cover ${program.heroImageClass ?? ''}`}
                 style={{ objectPosition: program.imagePosition }}
               />
             </div>

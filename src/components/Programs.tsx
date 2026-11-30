@@ -22,7 +22,7 @@ const ProgramCard = ({ slug, badge }: { slug: string; badge?: string }) => {
         src={program.image}
         alt={program.name}
         style={{ objectPosition: program.imagePosition }}
-        className="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700"
+        className={`absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700 ${program.cardImageClass ?? ''}`}
       />
       <div className="absolute inset-0 bg-gradient-to-t from-[#0c1322] via-[#0c1322]/60 to-transparent" />
       <div className="absolute inset-0 flex flex-col justify-end p-6 sm:p-8">
