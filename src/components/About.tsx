@@ -7,7 +7,7 @@ export const About = () => (
           NOT JUST A GYM.<br/>A <span style={{ color: '#dc2626' }}>COMMUNITY</span> FOR BETTER.
         </h2>
         <div className="space-y-6 text-base md:text-lg leading-relaxed" style={{ color: 'rgba(220, 226, 247, 0.7)' }}>
-          <p>At CrossFit Southie and STRIVE Fitness, we've stripped away the fluff. Our 10,000 sq. ft. facility is designed for one thing: result-driven performance. Whether it's your first workout or your thousandth, you'll be coached at your level.</p>
+          <p>At CrossFit Southie and STRIVE Boston, we've stripped away the fluff. Our 10,000 sq. ft. facility is designed for one thing: result-driven performance. Whether it's your first workout or your thousandth, you'll be coached at your level.</p>
           <p>Founded on the principles of functional movement and real camaraderie, we've built a culture where every PR is celebrated and every goal is supported.</p>
         </div>
         <div className="mt-10 md:mt-12 grid grid-cols-3 gap-4 md:gap-8">
