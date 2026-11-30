@@ -223,7 +223,7 @@ export const programs: Program[] = [
   {
     name: 'Nutrition Coaching',
     slug: 'nutrition-coaching',
-    shortDescription: '1-on-1 nutrition coaching with Coach Bobby Kasmire. $99 consult or $225/month coaching.',
+    shortDescription: '1-on-1 nutrition consults and monthly coaching.',
     fullDescription: 'Eat to support your training and your life.\nOne-on-one nutrition coaching with Coach Bobby Kasmire, who holds a Bachelor of Science in Nutrition Sciences. Start with a one-time consult, or get ongoing support with monthly 1:1 coaching.',
     image: '/imgs/storefront.jpg',
     imagePosition: '50% 60%',
