@@ -189,8 +189,7 @@ export const programs: Program[] = [
       { heading: 'After Fundamentals', text: 'When you finish, you will be ready for regular CrossFit classes. Fundamentals grads can join with a CROSSFIT + STRIVE membership, which also includes STRIVE classes.', link: { label: 'See membership pricing', href: '/pricing/' } },
     ],
     faqs: [
-      { q: 'Do I have to do Fundamentals before CrossFit classes?', a: 'It is optional, but it is the best way to learn the movements before joining a regular class.' },
-      { q: 'What if I miss a session?', a: 'Sessions are not always made up, so try to make as many as you can. Talk to your coach about anything you missed.' },
+      { q: 'Do I have to do Fundamentals before CrossFit classes?', a: 'No. It is an optional on-ramp for anyone who wants to learn the movements before joining regular classes.' },
       { q: 'Can I try a class first?', a: 'Yes. Your first class is a free intro session.' },
     ],
     image: '/imgs/crossfit-front-squats.jpg',

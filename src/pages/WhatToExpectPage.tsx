@@ -76,7 +76,7 @@ export const WhatToExpectPage = () => {
             <div>
               <h2 className="text-2xl md:text-3xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Fundamentals Course (optional, for CrossFit)</h2>
               <p className="text-lg mb-4" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
-                Fundamentals is a monthly beginner course for people starting CrossFit. It meets every Monday and Thursday at 7pm, except holidays. STRIVE classes have no barbells or high-skill gymnastics, so you can join them right after your free class.
+                You don't need Fundamentals to join CrossFit classes, but it's a great on-ramp if you want to learn the movements first. This monthly beginner course meets every Monday and Thursday at 7pm, except holidays. STRIVE classes have no barbells or high-skill gymnastics, so you can join them right after your free class.
               </p>
               <ul className="space-y-2" style={{ color: 'rgba(220, 226, 247, 0.7)' }}>
                 <li className="flex items-start">
@@ -194,8 +194,7 @@ export const WhatToExpectPage = () => {
               { q: "How long is the Fundamentals course?", a: "Our Fundamentals course runs monthly, with classes every Monday and Thursday at 7pm throughout the month, except holidays." },
               { q: "What if I can't do a pull-up or push-up?", a: "No problem! All movements are scalable. Our coaches will teach you modified versions that work for your current fitness level, and you'll progress from there." },
               { q: "Are CrossFit and STRIVE safe for beginners?", a: "Yes. Every class is coached, and coaches scale the movements and weights to your level." },
-              { q: "What if I miss a Fundamentals session?", a: "Fundamentals sessions aren't always made up, so try to make as many as you can. If you miss one, talk to your coach about what you missed before joining regular classes." },
-              { q: "Do I need Fundamentals for STRIVE classes?", a: "No. Fundamentals is for CrossFit. STRIVE HIIT, Strength & Conditioning and HYROX classes are beginner-friendly, so you can start after your free class." },
+              { q: "Do I need to take Fundamentals first?", a: "No. You can join CrossFit or STRIVE classes after your free intro class. Fundamentals is an optional on-ramp for people who want to learn the CrossFit movements before joining regular classes." },
               { q: "What if I can't make any of the free trial class times?", a: "Email info@crossfitsouthie.com and we can set up a one-on-one intro session at a time that works for you." },
             ].map((item, idx) => (
               <div key={idx} className="p-6 rounded-lg" style={{ backgroundColor: '#191f2f' }}>
