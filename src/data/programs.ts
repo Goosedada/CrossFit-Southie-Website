@@ -65,7 +65,7 @@ export const programs: Program[] = [
     slug: 'hyrox',
     parent: 'strive',
     shortDescription: 'Running plus functional strength in a race format. Train for a HYROX event or just get fitter.',
-    fullDescription: 'Train for the world series of fitness racing.\nSTRIVE HYROX combines running with functional exercises like sled pushes, sandbag lunges and wall balls. Whether you are signed up for a HYROX race or just want serious endurance and conditioning, every class scales to you.',
+    fullDescription: 'Train for the world series of fitness racing.\nSTRIVE HYROX combines running with functional exercises like sled pushes, sandbag lunges and wall balls. Whether you are signed up for a HYROX race or just want serious endurance and conditioning, every class scales to you.\nNot a runner? All running can be subbed with biking.',
     seoDescription: 'STRIVE HYROX classes at our South Boston gym. Coached running and functional strength training for HYROX races. From $119 a month. Try a free class.',
     sections: [
       { heading: 'What is HYROX?', text: 'HYROX is a fitness race held around the world. Each race alternates running with functional workout stations, so it rewards both endurance and strength. Anyone can enter, from first-timers to elite athletes.' },
