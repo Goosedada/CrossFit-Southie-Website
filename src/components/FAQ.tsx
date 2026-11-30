@@ -6,8 +6,12 @@ export const FAQ = () => {
 
   const faqs = [
     {
-      question: "What is CrossFit, and is it right for me?",
-      answer: "CrossFit is a high-intensity fitness program designed to improve your strength, endurance, and overall health. Whether you're a beginner or an experienced athlete, our workouts are scalable to meet you where you are. Our experienced coaches will guide you through proper technique and help you progress at your own pace."
+      question: "CrossFit or STRIVE: which is right for me?",
+      answer: "Both are coached group classes that scale to any fitness level.\n\nCrossFit is a high-intensity program that combines weightlifting, gymnastics and conditioning to build strength, endurance and overall health. New to it? Our Fundamentals course teaches the basics first.\n\nSTRIVE is conditioning, strength and endurance training (STRIVE HIIT, STRIVE Strength & Conditioning and STRIVE HYROX) with no barbells or high-skill gymnastics, so it's quick to learn.\n\nWant to lift barbells and learn new skills? Choose CrossFit. Want a straightforward, sweaty workout? Choose STRIVE. Can't decide? CROSSFIT + STRIVE memberships include both.",
+      links: [
+        { label: "About CrossFit", href: "/programs/crossfit/" },
+        { label: "About STRIVE", href: "/programs/strive/" }
+      ]
     },
     {
       question: "Do I need to be fit before starting?",
@@ -78,7 +82,7 @@ export const FAQ = () => {
               </button>
               {/* Always in the page so search engines can read the answers */}
                 <div className="px-6 pb-4" hidden={openIndex !== index}>
-                  <p className="text-base leading-relaxed" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
+                  <p className="text-base leading-relaxed whitespace-pre-line" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
                     {faq.answer}
                   </p>
                   {faq.links?.map((link) => (
