@@ -88,7 +88,7 @@ export const SchedulePage = () => {
           </div>
 
           <div className="mt-8 grid md:grid-cols-2 gap-6 text-lg" style={body}>
-            <p><strong className="text-white">Open gym:</strong> weekdays from about 9am to 4pm, between classes. It is included with unlimited CrossFit memberships, and 24-hour access is a $10 monthly add-on.</p>
+            <p><strong className="text-white">Open gym:</strong> available all day during staffed hours with unlimited CrossFit memberships. Space is limited at 6am and 6pm on weekdays, and classes always take priority. 24-hour access is a $10 monthly add-on.</p>
             <p><strong className="text-white">Staffed hours:</strong> Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm, Sunday 9am to 12pm.</p>
             <p><strong className="text-white">New here?</strong> Your first class is free. Can't make any of the free trial times? Email <a href="mailto:info@crossfitsouthie.com" className="underline" style={{ color: '#dc2626' }}>info@crossfitsouthie.com</a> and we can set up a one-on-one intro.</p>
             <p><strong className="text-white">Pricing:</strong> STRIVE ONLY from $119 a month, CROSSFIT + STRIVE from $149 a month. <Link to="/pricing/" className="underline" style={{ color: '#dc2626' }}>See all pricing</Link></p>

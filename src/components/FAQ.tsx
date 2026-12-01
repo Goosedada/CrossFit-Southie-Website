@@ -31,7 +31,7 @@ export const FAQ = () => {
     },
     {
       question: "What are your gym hours?",
-      answer: "Our staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm, and Sunday 9am to 12pm. Unlimited CrossFit members have open gym access during staffed hours. You can add 24-hour access for a $10/month add-on, which lets you use the gym during non-staffed hours. Check the schedule for class times, which vary throughout the day."
+      answer: "Our staffed hours are Monday to Thursday 5am to 8pm, Friday 5am to 7pm, Saturday 7am to 1pm, and Sunday 9am to 12pm. Unlimited CrossFit members have open gym access all day during staffed hours. Space is limited at 6am and 6pm on weekdays, and classes always take priority. You can add 24-hour access for a $10/month add-on, which lets you use the gym during non-staffed hours. Check the schedule for class times, which vary throughout the day."
     },
     {
       question: "Do you accept drop-ins?",
