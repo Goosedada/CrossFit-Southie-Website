@@ -33,7 +33,7 @@ export const Hero = () => (
           Try a Free Class
         </a>
         <a
-          href="#programs"
+          href="/crossfit-or-strive/"
           className="px-6 sm:px-10 py-3 sm:py-5 text-base sm:text-lg md:text-xl font-black uppercase tracking-tighter border transition-all hover:bg-white/10 text-center"
           style={{ borderColor: 'rgba(255,255,255,0.2)', color: 'white', fontFamily: "'Space Grotesk', sans-serif" }}
         >
