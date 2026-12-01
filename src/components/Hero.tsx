@@ -9,10 +9,11 @@ export const Hero = () => (
       }} />
     </div>
     <div className="relative z-10 px-6 sm:px-8 md:px-20 max-w-5xl">
-      <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black tracking-tighter uppercase leading-[0.9] mb-4 sm:mb-6 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+      <h1 className="text-sm sm:text-base font-bold uppercase tracking-widest text-white/80 mb-2">CrossFit &amp; Group Fitness Classes in South Boston</h1>
+      <p className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black tracking-tighter uppercase leading-[0.9] mb-4 sm:mb-6 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
         EVERYDAY<br/>
         <span style={{ color: '#dc2626' }}>ATHLETE</span>
-      </h1>
+      </p>
       <h2 className="text-xl sm:text-2xl md:text-3xl font-black uppercase tracking-tight mb-3 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
         <span className="block">South Boston Gym</span>{' '}
         CrossFit <span style={{ color: '#dc2626' }}>+</span> STRIVE

@@ -29,9 +29,9 @@ export const truncate = (text: string, max: number) => {
 export const STATIC_PAGES: Record<string, PageMeta> = {
   '/': {
     path: '/',
-    title: 'South Boston Gym: CrossFit, STRIVE, HIIT & HYROX | CrossFit Southie',
+    title: 'CrossFit in Boston | South Boston Gym | CrossFit Southie',
     description:
-      'A South Boston gym for CrossFit, STRIVE HIIT, strength, HYROX and personal training. Expert coaches and 24-hour access. Try a free class!',
+      'Looking for CrossFit in Boston? CrossFit Southie in South Boston offers coached classes for all levels in a 10,000 sq ft gym. Your first class is on us.',
   },
   '/team': {
     path: '/team',
@@ -124,11 +124,11 @@ const PROGRAM_SEO_NAMES: Record<string, string> = {
   'personal-training': 'Personal Training',
 }
 
-export const programMeta = (program: { name: string; slug: string; parent?: string; shortDescription: string; seoDescription?: string }): PageMeta => {
+export const programMeta = (program: { name: string; slug: string; parent?: string; shortDescription: string; seoTitle?: string; seoDescription?: string }): PageMeta => {
   const name = PROGRAM_SEO_NAMES[program.slug] || program.name
   return {
     path: program.parent ? `/programs/${program.parent}/${program.slug}` : `/programs/${program.slug}`,
-    title: `${name} in South Boston, MA | ${SITE_NAME}`,
+    title: program.seoTitle || `${name} in South Boston, MA | ${SITE_NAME}`,
     description: truncate(program.seoDescription || `${program.shortDescription} Classes at ${SITE_NAME} in South Boston, MA.`, 158),
   }
 }
