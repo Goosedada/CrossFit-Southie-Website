@@ -39,6 +39,12 @@ export const STATIC_PAGES: Record<string, PageMeta> = {
     description:
       'Meet the coaches at CrossFit Southie in South Boston. Experienced, certified and passionate about helping every athlete reach their goals.',
   },
+  '/crossfit-or-strive': {
+    path: '/crossfit-or-strive',
+    title: 'CrossFit or STRIVE? | CrossFit Southie',
+    description:
+      'Compare CrossFit and STRIVE (HIIT, HYROX and strength classes) at CrossFit Southie in South Boston and find the right fit. Try a free class.',
+  },
   '/pricing': {
     path: '/pricing',
     title: 'Membership Pricing | CrossFit Southie',
