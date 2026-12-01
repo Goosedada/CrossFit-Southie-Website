@@ -76,7 +76,7 @@ export const WhatToExpectPage = () => {
             <div>
               <h2 className="text-2xl md:text-3xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Fundamentals Course (optional, for CrossFit)</h2>
               <p className="text-lg mb-4" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
-                You don't need Fundamentals to join CrossFit classes, but it's a great on-ramp if you want to learn the movements first. This monthly beginner course meets every Monday and Thursday at 7pm, except holidays. STRIVE classes have no barbells or high-skill gymnastics, so you can join them right after your free class.
+                You don't need Fundamentals to join CrossFit classes, but it's a great on-ramp if you want to learn the movements first. This monthly beginner course meets every Monday and Thursday at 7pm, except holidays. STRIVE classes have no high-skill gymnastics and use barbells only for basic lifts in Strength & Conditioning, so you can join them right after your free class.
               </p>
               <ul className="space-y-2" style={{ color: 'rgba(220, 226, 247, 0.7)' }}>
                 <li className="flex items-start">

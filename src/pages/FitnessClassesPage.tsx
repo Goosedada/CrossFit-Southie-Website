@@ -19,7 +19,7 @@ const CLASSES = [
   {
     name: 'STRIVE Strength & Conditioning',
     to: '/programs/strive/ssc/',
-    text: 'Group strength training paired with conditioning, without barbells or complicated lifts.',
+    text: 'Group strength training paired with conditioning, using basic barbell lifts only.',
     times: ['Monday, Wednesday and Friday: 6am'],
   },
   {
@@ -45,7 +45,7 @@ const PRICES = [
 
 const FAQS = [
   ['What fitness classes do you offer in South Boston?', 'CrossFit, STRIVE HIIT, STRIVE Strength & Conditioning, STRIVE HYROX and CrossFit Fundamentals.'],
-  ['Which class is best for a beginner?', 'All levels are welcome and every class scales to you. STRIVE classes have no barbells or high-skill gymnastics. If you want to learn CrossFit step by step, start with Fundamentals.'],
+  ['Which class is best for a beginner?', 'All levels are welcome and every class scales to you. STRIVE classes have no high-skill gymnastics, and only Strength & Conditioning uses barbells, for basic lifts. If you want to learn CrossFit step by step, start with Fundamentals.'],
   ['Can I try a class first?', 'Yes. Your first class is a free intro session. Arrive 5 to 10 minutes early, wear workout gear and bring a water bottle.'],
 ]
 

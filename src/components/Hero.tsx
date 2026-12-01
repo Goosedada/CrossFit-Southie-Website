@@ -19,7 +19,7 @@ export const Hero = () => (
         CrossFit <span style={{ color: '#dc2626' }}>+</span> STRIVE
       </h2>
       <p className="text-base sm:text-lg md:text-2xl mb-6 sm:mb-10 max-w-2xl leading-relaxed text-white">
-        Two ways to train, one community. CrossFit for barbells, gymnastics and conditioning. STRIVE for HIIT, strength and HYROX with no barbells or high-skill gymnastics. Every class scales to you.
+        Two ways to train, one community. CrossFit for barbells, gymnastics and conditioning. STRIVE for HIIT, strength and HYROX, with only basic barbell lifts in strength class and no high-skill gymnastics. Every class scales to you.
       </p>
       <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
         <a

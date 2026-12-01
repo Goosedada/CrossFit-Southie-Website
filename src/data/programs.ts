@@ -128,7 +128,7 @@ export const programs: Program[] = [
     faqs: [
       { q: 'Do I need to be in shape to start?', a: 'No. All levels are welcome and every class scales to you.' },
       { q: 'What happens at my first class?', a: 'Your first class is a complimentary intro session. Arrive 5 to 10 minutes early, wear workout gear and bring a water bottle.' },
-      { q: 'Are there barbells in STRIVE HIIT?', a: 'No. STRIVE classes have no barbells or high-skill gymnastics.' },
+      { q: 'Are there barbells in STRIVE HIIT?', a: 'No. STRIVE HIIT has no barbells or high-skill gymnastics.' },
     ],
     image: '/imgs/strive-hiit-bikes.jpg',
     imagePosition: '50% 40%'
@@ -138,16 +138,16 @@ export const programs: Program[] = [
     slug: 'ssc',
     parent: 'strive',
     shortDescription: 'Building lean muscle and improving athletic performance.',
-    fullDescription: 'Get stronger, step by step.\nSTRIVE Strength & Conditioning is coached group strength training paired with conditioning. It builds lean muscle and athletic performance, without barbells or complicated lifts.',
-    seoDescription: 'Coached strength and conditioning classes at our South Boston gym. Scalable, no barbells, from $119 a month. Try a free class.',
+    fullDescription: 'Get stronger, step by step.\nSTRIVE Strength & Conditioning is coached group strength training paired with conditioning. It builds lean muscle and athletic performance, using basic barbell lifts only, with no complicated lifts.',
+    seoDescription: 'Coached strength and conditioning classes at our South Boston gym. Scalable, basic barbell lifts only, from $119 a month. Try a free class.',
     sections: [
       { heading: 'How the training works', text: 'Each class pairs strength work with conditioning, and the plan builds over time:', list: [
-        'Strength: dumbbells, kettlebells, sleds and bodyweight exercises',
+        'Strength: basic barbell lifts, dumbbells, kettlebells, sleds and bodyweight exercises',
         'Conditioning: rowers, bikes and other machines to finish strong',
         'Progressive overload: the challenge goes up gradually as you get stronger',
         'Training phases: workouts are organized in blocks so you keep progressing',
       ], link: { label: 'See the class schedule', href: 'https://crossfitsouthie.sites.zenplanner.com/calendar.cfm' } },
-      { heading: 'Who it is for', text: 'People who want structured, coached strength training in a group, including anyone who would rather skip Olympic lifting and high-skill gymnastics. There are no barbells, and every class is completely scalable.' },
+      { heading: 'Who it is for', text: 'People who want structured, coached strength training in a group, including anyone who would rather skip Olympic lifting and high-skill gymnastics. Barbell work is limited to basic lifts, and every class is completely scalable.' },
       { heading: 'What you can expect', text: 'Stick with it and you can expect to:', list: [
         'Build lean muscle and get stronger',
         'Move better in everyday life and in sports',
@@ -164,7 +164,7 @@ export const programs: Program[] = [
     faqs: [
       { q: 'Do I need strength training experience?', a: 'No. All levels are welcome and coaches scale every class to you.' },
       { q: 'What happens at my first class?', a: 'Your first class is a complimentary intro session. Arrive 5 to 10 minutes early, wear workout gear and bring a water bottle.' },
-      { q: 'Does the class use barbells?', a: 'No. STRIVE classes have no barbells or high-skill gymnastics.' },
+      { q: 'Does the class use barbells?', a: 'Yes, for basic lifts only. There are no Olympic lifts or high-skill gymnastics.' },
     ],
     image: '/imgs/ssc-kettlebells.jpg',
     imagePosition: '50% 35%'
@@ -314,15 +314,15 @@ export const programs: Program[] = [
     name: 'STRIVE',
     slug: 'strive',
     shortDescription: 'HIIT, Strength & Conditioning and HYROX classes in one program.',
-    fullDescription: 'Three ways to train. One membership.\nSTRIVE is coached group training for conditioning, strength and endurance. There are no barbells or high-skill gymnastics, and every class scales to you, so it works whether you are brand new or already fit.',
-    seoDescription: 'STRIVE group fitness classes in South Boston: HIIT, Strength & Conditioning and HYROX. No barbells, all levels. From $119 a month. Try a free class.',
+    fullDescription: 'Three ways to train. One membership.\nSTRIVE is coached group training for conditioning, strength and endurance. Barbells are used only for basic lifts in Strength & Conditioning, there are no high-skill gymnastics, and every class scales to you, so it works whether you are brand new or already fit.',
+    seoDescription: 'STRIVE group fitness classes in South Boston: HIIT, Strength & Conditioning and HYROX. All levels. From $119 a month. Try a free class.',
     sections: [
       { heading: 'Choose your class', text: 'One membership gives you all three:', list: [
         'STRIVE HIIT: our signature conditioning class. Low skill, maximum effort',
         'STRIVE Strength & Conditioning: build lean muscle and athletic performance',
         'STRIVE HYROX: running plus functional exercises to prepare for fitness racing',
       ], link: { label: 'See the class schedule', href: 'https://crossfitsouthie.sites.zenplanner.com/calendar.cfm' } },
-      { heading: 'How STRIVE is different from CrossFit', text: 'STRIVE classes skip the barbells and high-skill gymnastics. You still get coaching, intensity and a great group, with movements that are quick to learn.' },
+      { heading: 'How STRIVE is different from CrossFit', text: 'STRIVE classes skip the complex barbell lifts and high-skill gymnastics. Only Strength & Conditioning uses barbells, for basic lifts. You still get coaching, intensity and a great group, with movements that are quick to learn.' },
       { heading: 'Memberships', text: 'Monthly memberships you can cancel at any time:', list: [
         'STRIVE ONLY: $119 a month for 2 classes a week, $149 for 3, $175 unlimited',
         'CROSSFIT + STRIVE: from $149 a month, includes CrossFit and STRIVE classes',

@@ -7,7 +7,7 @@ export const FAQ = () => {
   const faqs = [
     {
       question: "CrossFit or STRIVE: which is right for me?",
-      answer: "Both are coached group classes that scale to any fitness level.\n\nCrossFit is a high-intensity program that combines weightlifting, gymnastics and conditioning to build strength, endurance and overall health. New to it? Our Fundamentals course teaches the basics first.\n\nSTRIVE is conditioning, strength and endurance training (STRIVE HIIT, STRIVE Strength & Conditioning and STRIVE HYROX) with no barbells or high-skill gymnastics, so it's quick to learn.\n\nWant to lift barbells and learn new skills? Choose CrossFit. Want a straightforward, sweaty workout? Choose STRIVE. Can't decide? CROSSFIT + STRIVE memberships include both.",
+      answer: "Both are coached group classes that scale to any fitness level.\n\nCrossFit is a high-intensity program that combines weightlifting, gymnastics and conditioning to build strength, endurance and overall health. New to it? Our Fundamentals course teaches the basics first.\n\nSTRIVE is conditioning, strength and endurance training (STRIVE HIIT, STRIVE Strength & Conditioning and STRIVE HYROX) with no high-skill gymnastics and only basic barbell lifts in Strength & Conditioning, so it's quick to learn.\n\nWant to learn Olympic lifts and new skills? Choose CrossFit. Want a straightforward, sweaty workout? Choose STRIVE. Can't decide? CROSSFIT + STRIVE memberships include both.",
       links: [
         { label: "About CrossFit", href: "/programs/crossfit/" },
         { label: "About STRIVE", href: "/programs/strive/" }
@@ -15,7 +15,7 @@ export const FAQ = () => {
     },
     {
       question: "Do I need to be fit before starting?",
-      answer: "Not at all. All levels are welcome. Anyone can do CrossFit, and our Fundamentals program is designed for beginners. It teaches the basic movements before you join regular classes. Our STRIVE classes have no barbells or high-skill gymnastics and are completely scalable."
+      answer: "Not at all. All levels are welcome. Anyone can do CrossFit, and our Fundamentals program is designed for beginners. It teaches the basic movements before you join regular classes. Our STRIVE classes have no high-skill gymnastics, use barbells only for basic lifts in Strength & Conditioning, and are completely scalable."
     },
     {
       question: "What should I expect in my first class?",
