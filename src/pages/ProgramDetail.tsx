@@ -59,8 +59,11 @@ export const ProgramDetail = () => {
             </div>
           )}
           <h1 className="text-3xl md:text-4xl font-bold mb-6 tracking-tight text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-            {program.name}
+            {program.h1 ?? program.name}
           </h1>
+          {program.h1 && program.h1 !== program.name && (
+            <p className="text-lg font-bold uppercase tracking-widest mb-6 -mt-3" style={{ color: '#dc2626', fontFamily: "'Space Grotesk', sans-serif" }}>{program.name}</p>
+          )}
           <div className="text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
             {program.fullDescription.split('\n\n').map((section, idx) => (
               <div key={idx} className="mb-6">

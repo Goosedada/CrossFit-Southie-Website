@@ -21,6 +21,7 @@ export type Program = {
   actions?: ProgramAction[]
   // Replaces the standard "... in South Boston" search listing text
   seoTitle?: string
+  h1?: string
   seoDescription?: string
   // Longer page content shown under the buttons
   sections?: ProgramSection[]
@@ -32,6 +33,7 @@ export const programs: Program[] = [
   {
     name: 'CrossFit',
     slug: 'crossfit',
+    h1: 'CrossFit Classes in South Boston',
     shortDescription: 'Constant variety, functional movements, high intensity. Our core methodology for total fitness.',
     fullDescription: 'Strength and conditioning for every level.\nCrossFit builds all-around fitness using everyday movements, done at an intensity that is right for you. Whether you want to lose weight, build muscle, get better at a sport or simply feel better, every class scales to you.',
     sections: [
@@ -64,6 +66,7 @@ export const programs: Program[] = [
   {
     name: 'STRIVE HYROX',
     slug: 'hyrox',
+    h1: 'HYROX Training Classes in South Boston',
     parent: 'strive',
     shortDescription: 'Running plus functional strength in a race format. Train for a HYROX event or just get fitter.',
     fullDescription: 'Train for the world series of fitness racing.\nSTRIVE HYROX combines running with functional exercises like sled pushes, sandbag lunges and wall balls. Whether you are signed up for a HYROX race or just want serious endurance and conditioning, every class scales to you.\nNot a runner? All running can be subbed with biking.',
