@@ -116,7 +116,7 @@ export const PricingPage = () => {
       price: '$99',
       period: '/month',
       features: [
-        'Every Mon & Thurs of the month (except holidays)',
+        'Every Tues & Thurs of the month (except holidays)',
         'Proper movement patterns',
         'Build confidence',
         'Runs monthly at 7pm'

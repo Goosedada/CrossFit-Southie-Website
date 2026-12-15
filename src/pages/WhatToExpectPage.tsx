@@ -76,7 +76,7 @@ export const WhatToExpectPage = () => {
             <div>
               <h2 className="text-2xl md:text-3xl font-bold mb-4 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Fundamentals Course (optional, for CrossFit)</h2>
               <p className="text-lg mb-4" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
-                You don't need Fundamentals to join CrossFit classes, but it's a great on-ramp if you want to learn the movements first. This monthly beginner course meets every Monday and Thursday at 7pm, except holidays. STRIVE classes have no high-skill gymnastics and use barbells only for basic lifts in Strength & Conditioning, so you can join them right after your free class.
+                You don't need Fundamentals to join CrossFit classes, but it's a great on-ramp if you want to learn the movements first. This monthly beginner course meets every Tuesday and Thursday at 7pm, except holidays. STRIVE classes have no high-skill gymnastics and use barbells only for basic lifts in Strength & Conditioning, so you can join them right after your free class.
               </p>
               <ul className="space-y-2" style={{ color: 'rgba(220, 226, 247, 0.7)' }}>
                 <li className="flex items-start">
@@ -191,7 +191,7 @@ export const WhatToExpectPage = () => {
           <h2 className="text-2xl md:text-3xl font-bold mb-6 text-white text-center" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Common Questions</h2>
           <div className="space-y-4">
             {[
-              { q: "How long is the Fundamentals course?", a: "Our Fundamentals course runs monthly, with classes every Monday and Thursday at 7pm throughout the month, except holidays." },
+              { q: "How long is the Fundamentals course?", a: "Our Fundamentals course runs monthly, with classes every Tuesday and Thursday at 7pm throughout the month, except holidays." },
               { q: "What if I can't do a pull-up or push-up?", a: "No problem! All movements are scalable. Our coaches will teach you modified versions that work for your current fitness level, and you'll progress from there." },
               { q: "Are CrossFit and STRIVE safe for beginners?", a: "Yes. Every class is coached, and coaches scale the movements and weights to your level." },
               { q: "Do I need to take Fundamentals first?", a: "No. You can join CrossFit or STRIVE classes after your free intro class. Fundamentals is an optional on-ramp for people who want to learn the CrossFit movements before joining regular classes." },

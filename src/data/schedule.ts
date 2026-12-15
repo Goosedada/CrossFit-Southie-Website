@@ -18,8 +18,8 @@ const cf = (times: string[]) => times.map((time) => ({ time, type: 'crossfit' as
 const weekdayCF = cf(['5:00 AM', '6:00 AM', '7:00 AM', '8:00 AM', '11:00 AM', '4:00 PM', '5:00 PM', '6:00 PM', '7:00 PM'])
 
 export const WEEK: Record<(typeof DAYS)[number], { time: string; type: ClassType }[]> = {
-  Monday: [...weekdayCF, { time: '6:00 AM', type: 'ssc' }, { time: '6:00 PM', type: 'hybrid' }, { time: '7:00 PM', type: 'fundamentals' }],
-  Tuesday: [...weekdayCF, { time: '6:00 AM', type: 'hiit' }, { time: '6:00 PM', type: 'hyrox' }],
+  Monday: [...weekdayCF, { time: '6:00 AM', type: 'ssc' }, { time: '6:00 PM', type: 'hybrid' }],
+  Tuesday: [...weekdayCF, { time: '6:00 AM', type: 'hiit' }, { time: '6:00 PM', type: 'hyrox' }, { time: '7:00 PM', type: 'fundamentals' }],
   Wednesday: [...weekdayCF, { time: '6:00 AM', type: 'ssc' }, { time: '6:00 PM', type: 'hyrox' }],
   Thursday: [...weekdayCF, { time: '6:00 AM', type: 'hyrox' }, { time: '6:00 PM', type: 'hyrox' }, { time: '7:00 PM', type: 'fundamentals' }],
   Friday: [...cf(['5:00 AM', '6:00 AM', '7:00 AM', '8:00 AM', '9:30 AM', '11:00 AM', '4:00 PM', '5:00 PM', '6:00 PM']), { time: '6:00 AM', type: 'ssc' }],
