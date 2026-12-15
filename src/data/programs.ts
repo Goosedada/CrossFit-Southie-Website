@@ -53,7 +53,7 @@ export const programs: Program[] = [
       ] },
       { heading: 'Ten kinds of fitness', text: 'We train endurance, stamina, strength, flexibility, power, speed, coordination, agility, balance and accuracy. Our specialty is not specializing.', link: { label: 'Read about the 10 components of physical fitness', href: '/10-components-physical-fitness/' } },
       { heading: 'Health, not just performance', text: 'You do not need to want to be an athlete. Getting stronger and fitter supports healthy blood pressure, body composition and bone density, and strength helps you stay independent as you age.' },
-      { heading: 'New to CrossFit?', text: 'Your first class is a free intro session. If you want to build a foundation before joining regular classes, our Fundamentals course meets Mondays and Thursdays at 7pm, except holidays.', link: { label: 'See what to expect', href: '/what-to-expect/' } },
+      { heading: 'New to CrossFit?', text: 'Your first class is a free intro session. If you want to build a foundation before joining regular classes, our Fundamentals course meets Tuesdays and Thursdays at 7pm, except holidays.', link: { label: 'See what to expect', href: '/what-to-expect/' } },
     ],
     faqs: [
       { q: 'Do I need to be in shape to start?', a: 'No. All levels are welcome and every class scales to you.' },
@@ -177,10 +177,10 @@ export const programs: Program[] = [
     slug: 'fundamentals',
     shortDescription: 'Build a foundation before joining regular classes. Learn proper movement patterns.',
     fullDescription: 'The best way to start CrossFit.\nFundamentals is a small-group course for beginners. You learn the core movements safely, build confidence, and finish ready to join any class on the schedule.',
-    seoDescription: 'CrossFit Fundamentals in South Boston: a monthly beginner course, Mondays and Thursdays at 7pm, $99. Learn the movements with a coach.',
+    seoDescription: 'CrossFit Fundamentals in South Boston: a monthly beginner course, Tuesdays and Thursdays at 7pm, $99. Learn the movements with a coach.',
     sections: [
       { heading: 'When it meets', text: 'Fundamentals runs as a monthly course:', list: [
-        'Every Monday and Thursday at 7pm for the month (except holidays)',
+        'Every Tuesday and Thursday at 7pm for the month (except holidays)',
         'Small group with personal attention from a coach',
         '$99 for the month',
       ], link: { label: 'Sign up', href: 'https://crossfitsouthie.sites.zenplanner.com/sign-up-now.cfm' } },

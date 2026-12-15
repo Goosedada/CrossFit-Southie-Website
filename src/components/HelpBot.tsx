@@ -17,7 +17,7 @@ const TOPICS: Topic[] = [
   { label: "Hours", keys: ["hour", "open", "close", "time", "schedule", "24"],
     answer: "Staffed hours: Mon to Thu 5am to 8pm, Fri 5am to 7pm, Sat 7am to 1pm, Sun 9am to 12pm. 24-hour access is a $10 monthly add-on. Class times vary, so check the schedule.", link: ["Schedule", "https://crossfitsouthie.sites.zenplanner.com/calendar.cfm"] },
   { label: "Beginners", keys: ["beginner", "new", "never", "fundamental", "shape", "experience"],
-    answer: "New to this? All levels are welcome. Fundamentals teaches the basic CrossFit movements before you join regular classes. It runs Mondays and Thursdays at 7pm, except holidays.", link: ["Fundamentals", "/programs/fundamentals/"] },
+    answer: "New to this? All levels are welcome. Fundamentals teaches the basic CrossFit movements before you join regular classes. It runs Tuesdays and Thursdays at 7pm, except holidays.", link: ["Fundamentals", "/programs/fundamentals/"] },
   { label: "Classes", keys: ["class", "program", "hyrox", "hiit", "strive", "strength", "crossfit"],
     answer: "We offer CrossFit, STRIVE HIIT, STRIVE Strength & Conditioning, STRIVE HYROX, Fundamentals and Personal Training.", link: ["What to expect", "/what-to-expect/"] },
   { label: "Nutrition & PT", keys: ["nutrition", "nutrition coach", "consult", "diet", "physical therap", "physio", "injur", "rehab", "pain"],

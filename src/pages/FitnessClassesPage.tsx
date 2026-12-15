@@ -32,7 +32,7 @@ const CLASSES = [
     name: 'CrossFit Fundamentals',
     to: '/programs/fundamentals/',
     text: 'A monthly small-group course for beginners who want to learn the movements before joining CrossFit classes.',
-    times: ['Monday and Thursday: 7pm, except holidays'],
+    times: ['Tuesday and Thursday: 7pm, except holidays'],
   },
 ]
 
