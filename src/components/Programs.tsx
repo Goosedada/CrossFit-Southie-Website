@@ -14,7 +14,7 @@ const GroupHeading = ({ title, to }: { title: string; to?: string }) => (
   </div>
 )
 
-const ProgramCard = ({ slug, badge }: { slug: string; badge?: string }) => {
+const ProgramCard = ({ slug, badge, title, label }: { slug: string; badge?: string; title?: string; label?: string }) => {
   const program = programs.find((p) => p.slug === slug)!
   return (
     <Link to={programPath(program)} className="group relative overflow-hidden rounded-xl min-h-[240px] lg:min-h-[300px] block" style={{ backgroundColor: '#232a3a' }}>
@@ -27,7 +27,8 @@ const ProgramCard = ({ slug, badge }: { slug: string; badge?: string }) => {
       <div className="absolute inset-0 bg-gradient-to-t from-[#0c1322] via-[#0c1322]/60 to-transparent" />
       <div className="absolute inset-0 flex flex-col justify-end p-6 sm:p-8">
         {badge && <span className="text-white px-3 py-1 text-xs font-bold uppercase mb-3 inline-block w-fit rounded" style={{ backgroundColor: '#dc2626' }}>{badge}</span>}
-        <h4 className="text-2xl sm:text-3xl md:text-2xl lg:text-3xl font-black text-white uppercase mb-2" style={headingFont}>{program.name}</h4>
+        {label && <span className="text-xs font-bold uppercase tracking-widest mb-1" style={{ ...headingFont, color: '#dc2626' }}>{label}</span>}
+        <h4 className="text-2xl sm:text-3xl md:text-2xl lg:text-3xl font-black text-white uppercase mb-2" style={headingFont}>{title ?? program.name}</h4>
         <p className="text-sm sm:text-base" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>{program.shortDescription}</p>
       </div>
     </Link>
@@ -55,7 +56,7 @@ export const Programs = () => (
 
       <GroupHeading title="STRIVE" to="/programs/strive/" />
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
-        <ProgramCard slug="hyrox" />
+        <ProgramCard slug="hyrox" title="HYROX Training" label="STRIVE" />
         <ProgramCard slug="hiit" />
         <ProgramCard slug="ssc" />
       </div>

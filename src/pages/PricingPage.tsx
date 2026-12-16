@@ -191,7 +191,7 @@ export const PricingPage = () => {
       <section className="py-20 px-4" style={{ backgroundColor: '#0c1322' }}>
         <div className="max-w-6xl mx-auto">
           <h1 className="text-3xl md:text-4xl font-bold mb-4 text-center tracking-tight text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-            MEMBERSHIP OPTIONS
+            Gym Membership Pricing in South Boston
           </h1>
           <p className="text-center mb-12 max-w-2xl mx-auto" style={{ color: 'rgba(220, 226, 247, 0.6)' }}>
             All memberships are monthly and can be cancelled at any time. Class packs are also available.

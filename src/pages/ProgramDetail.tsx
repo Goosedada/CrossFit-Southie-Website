@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
 import { programs, programPath, subPrograms } from '@/data/programs'
+import { DAYS, WEEK, shortTime } from '@/data/schedule'
 import { Footer } from '@/components/Footer'
 import { usePageMeta } from '@/hooks/usePageMeta'
 import { notFoundMeta, programMeta } from '@/seo/meta'
@@ -109,6 +110,20 @@ export const ProgramDetail = () => {
           )}
         </div>
       </section>
+      {program.slug === 'hyrox' && (
+        <section className="pb-12 px-4" style={{ backgroundColor: '#0c1322' }}>
+          <div className="max-w-2xl mx-auto">
+            <h2 className="text-2xl font-bold mb-3 text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>HYROX Class Times in South Boston</h2>
+            <ul className="space-y-2 text-lg" style={{ color: 'rgba(220, 226, 247, 0.8)' }}>
+              {DAYS.map((day) => {
+                const times = WEEK[day].filter((c) => c.type === 'hyrox').map((c) => shortTime(c.time))
+                return times.length ? <li key={day}><span className="font-bold text-white">{day}:</span> {times.join(', ')}</li> : null
+              })}
+            </ul>
+            <Link to="/schedule/" className="inline-block mt-3 font-bold underline" style={{ color: '#dc2626' }}>See the full class schedule</Link>
+          </div>
+        </section>
+      )}
       {program.sections && (
         <section className="pb-20 px-4" style={{ backgroundColor: '#0c1322' }}>
           <div className="max-w-2xl mx-auto">

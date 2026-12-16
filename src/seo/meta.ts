@@ -89,7 +89,7 @@ export const STATIC_PAGES: Record<string, PageMeta> = {
   },
   '/fitness-classes': {
     path: '/fitness-classes',
-    title: 'Fitness Classes in South Boston | CrossFit Southie',
+    title: 'Group Fitness & Gym Classes in South Boston | CrossFit Southie',
     description:
       'Group fitness classes in South Boston: CrossFit, HIIT, strength and conditioning and HYROX. See class times and prices. First class free.',
   },

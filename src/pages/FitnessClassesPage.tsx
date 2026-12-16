@@ -65,7 +65,7 @@ export const FitnessClassesPage = () => {
       <article className="py-8 px-6 md:px-8" style={{ backgroundColor: '#0c1322' }}>
         <div className="max-w-3xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-black uppercase tracking-tighter mb-6 text-white" style={heading}>
-            Fitness Classes in South Boston
+            Group Fitness Classes in South Boston
           </h1>
           <p className="text-lg mb-8" style={body}>
             CrossFit Southie runs coached group fitness classes in a 10,000 sq ft gym at 383 Dorchester Ave Front. Pick the style that suits you, from interval training and strength work to HYROX and CrossFit.
