@@ -70,8 +70,8 @@ export const programs: Program[] = [
     parent: 'strive',
     shortDescription: 'Running plus functional strength in a race format. Train for a HYROX event or just get fitter.',
     fullDescription: 'Train for the world series of fitness racing.\nSTRIVE HYROX combines running with functional exercises like sled pushes, sandbag lunges and wall balls. Whether you are signed up for a HYROX race or just want serious endurance and conditioning, every class scales to you.\nNot a runner? All running can be subbed with biking.',
-    seoTitle: 'HYROX Training Classes in South Boston | CrossFit Southie',
-    seoDescription: 'STRIVE HYROX classes at our South Boston gym. Coached running and functional strength training for HYROX races. From $119 a month. Try a free class.',
+    seoTitle: 'HYROX Boston Training & Classes | CrossFit Southie',
+    seoDescription: 'HYROX training and classes in Boston (South Boston) at CrossFit Southie. Coached running and functional strength, all levels. From $119/mo. First class free.',
     sections: [
       { heading: 'What is HYROX?', text: 'HYROX is a fitness race held around the world. Each race alternates running with functional workout stations, so it rewards both endurance and strength. Anyone can enter, from first-timers to elite athletes.' },
       { heading: 'What you will do in class', text: 'Classes are coached and built around the kind of work you will see on race day:', list: [
@@ -103,6 +103,8 @@ export const programs: Program[] = [
   {
     name: 'STRIVE HIIT',
     slug: 'hiit',
+    h1: 'HIIT Classes in South Boston',
+    seoTitle: 'HIIT Classes in South Boston, MA | CrossFit Southie',
     parent: 'strive',
     shortDescription: 'Our signature conditioning-focused program. Low skill, maximum effort, total sweat.',
     fullDescription: 'Low skill. Maximum effort. Total sweat.\nSTRIVE HIIT is coached high-intensity interval training that builds your heart and lung fitness and burns calories in a fast-paced group class. It is a great place to start if you are new to fitness.',
@@ -139,6 +141,8 @@ export const programs: Program[] = [
   {
     name: 'STRIVE Strength & Conditioning',
     slug: 'ssc',
+    h1: 'Strength & Conditioning Classes in South Boston',
+    seoTitle: 'Strength & Conditioning in South Boston | CrossFit Southie',
     parent: 'strive',
     shortDescription: 'Building lean muscle and improving athletic performance.',
     fullDescription: 'Get stronger, step by step.\nSTRIVE Strength & Conditioning is coached group strength training paired with conditioning. It builds lean muscle and athletic performance, using basic barbell lifts only, with no complicated lifts.',
