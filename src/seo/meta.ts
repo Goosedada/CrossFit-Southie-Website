@@ -47,7 +47,7 @@ export const STATIC_PAGES: Record<string, PageMeta> = {
   },
   '/pricing': {
     path: '/pricing',
-    title: 'Membership Pricing | CrossFit Southie',
+    title: 'Gym Membership Pricing in South Boston | CrossFit Southie',
     description:
       'CrossFit Southie membership options and pricing in South Boston. Monthly memberships you can cancel any time. Start with a free trial class.',
   },
@@ -89,7 +89,7 @@ export const STATIC_PAGES: Record<string, PageMeta> = {
   },
   '/fitness-classes': {
     path: '/fitness-classes',
-    title: 'Group Fitness & Gym Classes in South Boston | CrossFit Southie',
+    title: 'Fitness & Gym Classes in South Boston | CrossFit Southie',
     description:
       'Group fitness classes in South Boston: CrossFit, HIIT, strength and conditioning and HYROX. See class times and prices. First class free.',
   },

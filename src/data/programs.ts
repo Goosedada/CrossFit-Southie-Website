@@ -320,6 +320,8 @@ export const programs: Program[] = [
   {
     name: 'STRIVE',
     slug: 'strive',
+    h1: 'STRIVE Group Fitness Classes in South Boston',
+    seoTitle: 'STRIVE Fitness Classes in South Boston | CrossFit Southie',
     shortDescription: 'HIIT, Strength & Conditioning and HYROX classes in one program.',
     fullDescription: 'Three ways to train. One membership.\nSTRIVE is coached group training for conditioning, strength and endurance. Barbells are used only for basic lifts in Strength & Conditioning, there are no high-skill gymnastics, and every class scales to you, so it works whether you are brand new or already fit.',
     seoDescription: 'STRIVE group fitness classes in South Boston: HIIT, Strength & Conditioning and HYROX. All levels. From $119 a month. Try a free class.',
